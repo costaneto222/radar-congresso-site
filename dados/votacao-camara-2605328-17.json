@@ -1,0 +1,26 @@
+{
+ "id": "camara:2605328-17",
+ "casa": "camara",
+ "data_iso": "2026-12-02",
+ "materia": "PL 808/2026",
+ "descricao": "Aprovado o requerimento nº 1366/2026, Da Sra. Renilce Nicodemos, que solicita urgência (art. 155) para o PL 6052/2025.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2605328-17",
+ "analise": null
+}
