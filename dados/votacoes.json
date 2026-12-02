@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2636164-40",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 3402/2026",
+  "titulo": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T18:47:01"
+ },
+ {
+  "id": "camara:2636164-37",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 3402/2026",
+  "titulo": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 295,
+   "nao": 114,
+   "abstencao": 1,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 410
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-02T18:47:03"
+ },
+ {
   "id": "camara:2599023-17",
   "casa": "camara",
   "data_iso": "2026-12-02",
@@ -1151,18 +1195,18 @@
   "titulo": "PEC do Fundo Constitucional do DF",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
+   "sim": 63,
    "nao": 0,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 4,
+   "nao_compareceu": 13,
+   "outros": 18,
+   "total": 63
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-02T18:02:00"
  },
  {
@@ -1173,18 +1217,18 @@
   "titulo": "PEC do Fundo Constitucional do DF",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 59,
+   "nao": 1,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 5,
+   "nao_compareceu": 15,
+   "outros": 21,
+   "total": 60
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-02T18:02:00"
  },
  {

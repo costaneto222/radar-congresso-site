@@ -3,6 +3,183 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2636164-37",
+   "slug": "camara-2636164-37",
+   "arquivo": "data/analises/camara-2636164-37.json",
+   "titulo": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2636164-37.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-02",
+    "materia": "PL 3402/2026",
+    "ementa_materia": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+    "descricao_oficial_da_votacao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: 1; Total: 410.",
+    "objeto_votado": "SBT 1/0: Altera a Lei nº 13.483, de 21 de setembro de 2017.",
+    "contexto_extra": "Votação em turno único.\nParecer proferido em Plenário pelo Relator Dep. André Figueiredo (PDT/CE) pela:\r\n• Comissão de Ciência, Tecnologia e Inovação, que conclui pela aprovação do Projeto de Lei nº 3.402, de 2026, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 3.402, de 2026, e do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação; e, no mérito, pela aprovação do Projeto de Lei nº 3.402, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.402, de 2026, e do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 295,
+     "nao": 114,
+     "abstencao": 1,
+     "obstrucao": 0,
+     "total": 410
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 103
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2636164-37",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2636164-37/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636164"
+    ]
+   }
+  },
+  {
+   "votacao_id": "senado:7122",
+   "slug": "senado-7122",
+   "arquivo": "data/analises/senado-7122.json",
+   "titulo": "PEC do Fundo Constitucional do DF",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7122.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-02",
+    "materia": "PEC 1/2025",
+    "ementa_materia": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+    "descricao_oficial_da_votacao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
+    "objeto_votado": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 63,
+     "nao": 0,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 63
+    },
+    "nao_votaram": {
+     "Não compareceu": 13,
+     "Ausência com justificativa oficial": 4,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
+     "https://legis.senado.leg.br/dadosabertos/processo/8786193"
+    ]
+   }
+  },
+  {
+   "votacao_id": "senado:7121",
+   "slug": "senado-7121",
+   "arquivo": "data/analises/senado-7121.json",
+   "titulo": "PEC do Fundo Constitucional do DF",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7121.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-02",
+    "materia": "PEC 1/2025",
+    "ementa_materia": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+    "descricao_oficial_da_votacao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
+    "objeto_votado": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 59,
+     "nao": 1,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 60
+    },
+    "nao_votaram": {
+     "Não compareceu": 15,
+     "Ausência com justificativa oficial": 5,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
+     "https://legis.senado.leg.br/dadosabertos/processo/8786193"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2394518-60",
    "slug": "camara-2394518-60",
    "arquivo": "data/analises/camara-2394518-60.json",
