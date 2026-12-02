@@ -1,5 +1,137 @@
 [
  {
+  "id": "camara:2377756-25",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 3889/2023",
+  "titulo": "Estabelece normas gerais para a proteção e promoção da arborização e da paisagem urbana",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T19:47:03"
+ },
+ {
+  "id": "camara:2345748-23",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 71/2023",
+  "titulo": "-Institui a Política Nacional de Infraestrutura Verde",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T19:47:02"
+ },
+ {
+  "id": "camara:2661311-7",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 4309/2021",
+  "titulo": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 397,
+   "nao": 28,
+   "abstencao": 1,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 426
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-02T19:47:24"
+ },
+ {
+  "id": "camara:2377756-24",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 3889/2023",
+  "titulo": "Estabelece normas gerais para a proteção e promoção da arborização e da paisagem urbana",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T19:47:21"
+ },
+ {
+  "id": "camara:2345748-22",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 71/2023",
+  "titulo": "-Institui a Política Nacional de Infraestrutura Verde",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T19:47:19"
+ },
+ {
+  "id": "camara:2335147-26",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 2509/2022",
+  "titulo": "Institui a Política Nacional de Infraestrutura Verde",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T19:47:22"
+ },
+ {
   "id": "camara:2660246-7",
   "casa": "camara",
   "data_iso": "2026-12-02",
