@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2341099-75",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PLP 150/2022",
+  "titulo": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 396,
+   "nao": 41,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 437
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-02T20:32:02"
+ },
+ {
   "id": "camara:2377756-25",
   "casa": "camara",
   "data_iso": "2026-12-02",
