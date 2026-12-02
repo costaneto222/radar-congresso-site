@@ -12,8 +12,8 @@
   "obstrucao": 0,
   "presente_sem_voto": 0,
   "presidencia": 1,
-  "ausencia_justificada": 5,
-  "nao_compareceu": 15,
+  "ausencia_justificada": 6,
+  "nao_compareceu": 14,
   "outros": 21,
   "total": 60
  },
@@ -332,9 +332,9 @@
   {
    "votacao_id": "senado:7121",
    "parlamentar_id": "senado:3806",
-   "sigla": "NCom",
-   "classe": "nao_compareceu",
-   "descricao_oficial": "Não Compareceu",
+   "sigla": "AP",
+   "classe": "ausencia_justificada",
+   "descricao_oficial": "Atividade parlamentar",
    "partido": "PODE",
    "uf": "PA",
    "nome": "Zequinha Marinho",

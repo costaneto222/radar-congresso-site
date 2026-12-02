@@ -3,6 +3,118 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2341099-79",
+   "slug": "camara-2341099-79",
+   "arquivo": "data/analises/camara-2341099-79.json",
+   "titulo": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2341099-79.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-02",
+    "materia": "PLP 150/2022",
+    "ementa_materia": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.",
+    "descricao_oficial_da_votacao": "Mantido o texto. Sim: 289; Não: 128; Total: 417.",
+    "objeto_votado": "DTQ 1/0: Destaque para Votação em Separado - PLP 150/2022",
+    "contexto_extra": "Votação do DTQ 1 (NOVO): Destaque para Votação em Separado do art. 26 da Lei nº 14.133/2021, alterado pelo art. 16 do Substitutivo de Plenário, apresentado ao PLP 150/2022 (161, I).\nParecer proferido em Plenário pelo Relator Dep. Rodrigo Rollemberg (PSB/DF) pela:\r\n• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Projeto de Lei Complementar nº 150, de 2022, e do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei Complementar nº 150, de 2022, e do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional, na forma do Substitutivo adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei Complementar nº 150, de 2022, do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional e do Substitutivo adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, com substitutivo",
+    "resultado": "",
+    "placar": {
+     "sim": 289,
+     "nao": 128,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 417
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 96
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Coronel Fernanda",
+      "partido": "PL",
+      "uf": "MT",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-79",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-79/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2341099"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2341099-75",
    "slug": "camara-2341099-75",
    "arquivo": "data/analises/camara-2341099-75.json",
@@ -752,8 +864,8 @@
      "total": 63
     },
     "nao_votaram": {
-     "Não compareceu": 13,
-     "Ausência com justificativa oficial": 4,
+     "Não compareceu": 12,
+     "Ausência com justificativa oficial": 5,
      "Presidiu (não vota)": 1
     },
     "orientacoes": [],
@@ -788,8 +900,8 @@
      "total": 60
     },
     "nao_votaram": {
-     "Não compareceu": 15,
-     "Ausência com justificativa oficial": 5,
+     "Não compareceu": 14,
+     "Ausência com justificativa oficial": 6,
      "Presidiu (não vota)": 1
     },
     "orientacoes": [],
