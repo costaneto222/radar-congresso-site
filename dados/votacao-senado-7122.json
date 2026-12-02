@@ -1,0 +1,26 @@
+{
+ "id": "senado:7122",
+ "casa": "senado",
+ "data_iso": "2026-12-02",
+ "materia": "PEC 1/2025",
+ "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, em segundo turno.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
+ "analise": null
+}
