@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2462635-70",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 3965/2024",
+  "titulo": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T18:02:02"
+ },
+ {
+  "id": "camara:2462635-67",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 3965/2024",
+  "titulo": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T18:02:03"
+ },
+ {
+  "id": "camara:2462635-65",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 3965/2024",
+  "titulo": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T18:02:05"
+ },
+ {
+  "id": "camara:2462635-62",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 3965/2024",
+  "titulo": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T18:02:06"
+ },
+ {
+  "id": "camara:2462635-59",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 3965/2024",
+  "titulo": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T18:02:08"
+ },
+ {
   "id": "camara:2462635-57",
   "casa": "camara",
   "data_iso": "2026-12-03",
