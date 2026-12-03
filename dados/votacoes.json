@@ -1,5 +1,137 @@
 [
  {
+  "id": "camara:2655695-12",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 5756/2026",
+  "titulo": "Ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T21:17:02"
+ },
+ {
+  "id": "camara:2655695-11",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 5756/2026",
+  "titulo": "Ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T21:17:03"
+ },
+ {
+  "id": "camara:2661313-7",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 3417/2026",
+  "titulo": "Criação de varas Federais no âmbito da Justiça Federal",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T21:17:05"
+ },
+ {
+  "id": "camara:2628054-47",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 2632/2026",
+  "titulo": "Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres, denominada “Mulheres em Movimento”",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T21:17:06"
+ },
+ {
+  "id": "camara:2628054-44",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 2632/2026",
+  "titulo": "Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres, denominada “Mulheres em Movimento”",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T21:17:08"
+ },
+ {
+  "id": "camara:2661567-7",
+  "casa": "camara",
+  "data_iso": "2026-12-02",
+  "materia": "PL 5756/2026",
+  "titulo": "Ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-02T21:17:09"
+ },
+ {
   "id": "camara:2336566-79",
   "casa": "camara",
   "data_iso": "2026-12-02",
