@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:2448532-39",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 2826/2024",
+  "titulo": "Aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T13:47:02"
+ },
+ {
+  "id": "camara:2661809-7",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PLP 321/2026",
+  "titulo": "Elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T13:47:03"
+ },
+ {
+  "id": "camara:2660334-7",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 2500/2025",
+  "titulo": "Endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T13:47:05"
+ },
+ {
+  "id": "camara:2652979-7",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 4754/2024",
+  "titulo": "Prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T13:47:06"
+ },
+ {
   "id": "camara:2405324-66",
   "casa": "camara",
   "data_iso": "2026-12-02",
