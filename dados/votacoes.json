@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2562481-50",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 4675/2025",
+  "titulo": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados…",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T17:02:02"
+ },
+ {
+  "id": "camara:2562481-46",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 4675/2025",
+  "titulo": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 311,
+   "nao": 160,
+   "abstencao": 2,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 473
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-03T17:02:03"
+ },
+ {
   "id": "camara:2562481-42",
   "casa": "camara",
   "data_iso": "2026-12-03",

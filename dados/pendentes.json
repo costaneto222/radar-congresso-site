@@ -3,6 +3,146 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2562481-46",
+   "slug": "camara-2562481-46",
+   "arquivo": "data/analises/camara-2562481-46.json",
+   "titulo": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2562481-46.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-03",
+    "materia": "PL 4675/2025",
+    "ementa_materia": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+    "descricao_oficial_da_votacao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques.",
+    "objeto_votado": "RPD 52/0: Votação Nominal do Destaque de Emenda - PL 4675/2025-Destaque de Emenda - PL 4675/2025",
+    "contexto_extra": "Votação em turno único.\nParecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:\r\n• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 311,
+     "nao": 160,
+     "abstencao": 2,
+     "obstrucao": 0,
+     "total": 473
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 41
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Detinha",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Josimar Maranhãozinho",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Pastor Gil",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Carvalho",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-46",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-46/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2562481-42",
    "slug": "camara-2562481-42",
    "arquivo": "data/analises/camara-2562481-42.json",
