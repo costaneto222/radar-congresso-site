@@ -977,8 +977,8 @@
     },
     "nao_votaram": {
      "Presente, não registrou voto": 8,
-     "Não compareceu": 3,
-     "Ausência com justificativa oficial": 1,
+     "Ausência com justificativa oficial": 2,
+     "Não compareceu": 2,
      "Presidiu (não vota)": 1
     },
     "orientacoes": [],
@@ -1022,9 +1022,9 @@
      "total": 63
     },
     "nao_votaram": {
-     "Não compareceu": 3,
-     "Ausência com justificativa oficial": 5,
+     "Ausência com justificativa oficial": 6,
      "Presente, não registrou voto": 9,
+     "Não compareceu": 2,
      "Presidiu (não vota)": 1
     },
     "orientacoes": [],
@@ -1059,9 +1059,9 @@
      "total": 60
     },
     "nao_votaram": {
-     "Não compareceu": 3,
+     "Ausência com justificativa oficial": 7,
      "Presente, não registrou voto": 11,
-     "Ausência com justificativa oficial": 6,
+     "Não compareceu": 2,
      "Presidiu (não vota)": 1
     },
     "orientacoes": [],

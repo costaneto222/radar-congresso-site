@@ -2477,8 +2477,8 @@
    "obstrucao": 0,
    "presente_sem_voto": 8,
    "presidencia": 1,
-   "ausencia_justificada": 1,
-   "nao_compareceu": 3,
+   "ausencia_justificada": 2,
+   "nao_compareceu": 2,
    "outros": 13,
    "total": 68
   },
@@ -2499,8 +2499,8 @@
    "obstrucao": 0,
    "presente_sem_voto": 9,
    "presidencia": 1,
-   "ausencia_justificada": 5,
-   "nao_compareceu": 3,
+   "ausencia_justificada": 6,
+   "nao_compareceu": 2,
    "outros": 18,
    "total": 63
   },
@@ -2521,8 +2521,8 @@
    "obstrucao": 0,
    "presente_sem_voto": 11,
    "presidencia": 1,
-   "ausencia_justificada": 6,
-   "nao_compareceu": 3,
+   "ausencia_justificada": 7,
+   "nao_compareceu": 2,
    "outros": 21,
    "total": 60
   },
