@@ -842,6 +842,51 @@
    }
   },
   {
+   "votacao_id": "senado:7123",
+   "slug": "senado-7123",
+   "arquivo": "data/analises/senado-7123.json",
+   "titulo": "Estatuto do Aprendiz",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7123.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-02",
+    "materia": "PL 6461/2019",
+    "ementa_materia": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023.",
+    "descricao_oficial_da_votacao": "Votação nominal da Emenda nº 16 ao Projeto de Lei nº 6.461, de 2019, destacada.",
+    "objeto_votado": "Votação nominal da Emenda nº 16 ao Projeto de Lei nº 6.461, de 2019, destacada.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 35,
+     "nao": 33,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 68
+    },
+    "nao_votaram": {
+     "Não compareceu": 11,
+     "Ausência com justificativa oficial": 1,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [
+     {
+      "numero": 16,
+      "autoria": "Senadora Tereza Cristina (PP/MS)",
+      "descricao": "Emenda 1 ao PL 6461/2019 (Atividades e multa)",
+      "url": "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/8d6cea52-1751-4cd3-ae72-a019c63c197a",
+      "texto": "SENADO FEDERAL\nEMENDA Nº \n(ao PL 6461/2019)\nAcrescente-se art. 429-B; e dê-se nova redação ao inciso II do caput do\nart. 434, ambos do Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-\nLei nº 5.452, de 1º de maio de 1943, na forma proposta pelo art. 3º do Projeto, nos\ntermos a seguir:\n“Art. 429-B. Excluem-se da base de cálculo da cota de aprendizagem:\nI – os aprendizes com contratos vigentes;\nII – as funções cuja natureza seja incompatível com o desempenho por\nmenores de dezoito anos, incluídas aquelas vedadas por motivo de insalubridade,\npericulosidade ou trabalho noturno;\nIII – as funções exercidas em atividades externas permanentes ou\nsazonais;\nIV – os empregados que exerçam funções proibidas/incompatíveis\npara menores de 18 (dezoito) anos ou que exijam formação profissional específica;\ne\nV – as funções exercidas sob contrato de safra, nos termos da\nLei nº 5.889, de 8 de junho de 1973, bem como os postos de trabalho criados\nexclusivamente em razão das etapas do ciclo produtivo agrícola.” (NR)\n“Art. 434. .......................................................................................................\n..........................................................................................................................\nII – R$ 1.500,00 (mil e quinhentos reais) multiplicado pelo número\nde aprendizes que deixou de ser contratado para atingimento da cota mínima\ndefinida no art. 429 deste Capítulo, multiplicado pelo número de meses em que a\ncota permaneceu descumprida durante a ação fiscal, limitada a 5 (cinco) meses no\nmesmo auto de infração; e\n................................................................................................................” (NR)\nJUSTIFICAÇÃO\nA presente emenda tem por objetivo aperfeiçoar dois aspectos\ncentrais do regime de aprendizagem profissional previsto no Projeto de Lei nº\nSF/26542.07843-13 (LexEdit)\n6.461, de 2019: os critérios utilizados para dimensionara cota de aprendizagem e a\nproporcionalidade da sanção aplicável ao seu descumprimento.\nA aprendizagem profissional constitui importanteinstrumento de\nqualificação, inclusão produtiva e inserção de adolescentes e jovens no mercado\nde trabalho. Seu fortalecimento, contudo, depende de regras que permitam\ntransformar a obrigação legal em oportunidades efetivamente formativas, seguras\ne compatíveis com as diferentes realidades produtivas do País. A presente proposta\nparte justamente dessa premissa. Não se pretende reduzir a proteção conferida ao\naprendiz nem afastar a responsabilidade dos empregadores, mas conferir maior\ncoerência, efetividade e segurança jurídica à execução da política pública.\nA obrigação de contratar aprendizes deve guardar correspondência\ncom funções que ofereçam condições concretas para o desenvolvimento da\nformação técnico-profissional. Quando a própria legislação reconhece que\ndeterminadas atividades envolvem condições insalubres ou perigosas, exigem\nlicença incompatível com menores de dezoito anos, apresentam naturez"
+     }
+    ],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
+     "https://legis.senado.leg.br/dadosabertos/processo/9044129",
+     "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/8d6cea52-1751-4cd3-ae72-a019c63c197a"
+    ]
+   }
+  },
+  {
    "votacao_id": "senado:7122",
    "slug": "senado-7122",
    "arquivo": "data/analises/senado-7122.json",

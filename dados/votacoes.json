@@ -2273,18 +2273,18 @@
   "titulo": "Estatuto do Aprendiz",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 35,
+   "nao": 33,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 1,
+   "nao_compareceu": 11,
+   "outros": 13,
+   "total": 68
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-02T21:53:32"
  },
  {
