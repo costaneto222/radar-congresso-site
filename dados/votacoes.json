@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2462635-57",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 3965/2024",
+  "titulo": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T17:47:02"
+ },
+ {
+  "id": "camara:2629121-27",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 2653/2026",
+  "titulo": "Concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T17:47:03"
+ },
+ {
+  "id": "camara:2629121-26",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 2653/2026",
+  "titulo": "Concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T17:47:05"
+ },
+ {
+  "id": "camara:2629121-21",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 2653/2026",
+  "titulo": "Concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T17:47:06"
+ },
+ {
+  "id": "camara:2629121-19",
+  "casa": "camara",
+  "data_iso": "2026-12-03",
+  "materia": "PL 2653/2026",
+  "titulo": "Concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-03T17:47:08"
+ },
+ {
   "id": "camara:2562481-68",
   "casa": "camara",
   "data_iso": "2026-12-03",
