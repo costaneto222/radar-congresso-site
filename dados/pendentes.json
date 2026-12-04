@@ -109,7 +109,7 @@
     "data_sessao": "2026-12-04",
     "materia": "PEC 34/2024",
     "ementa_materia": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
-    "descricao_oficial_da_votacao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial.",
+    "descricao_oficial_da_votacao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
     "objeto_votado": "RPD 14/0: Requerimento de Adiamento da Discussão - PEC 34/2024 Turno 2",
     "contexto_extra": "Votação em primeiro turno.",
     "resultado": "aprovado",
@@ -123,8 +123,84 @@
     "nao_votaram": {
      "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 64
     },
-    "orientacoes": [],
-    "contra_a_propria_bancada": [],
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Delegado Paulo Bilynskyj",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Rodrigo Valadares",
+      "partido": "PL",
+      "uf": "SE",
+      "voto": "Não",
+      "orientacao": "Sim"
+     }
+    ],
     "emendas": [],
     "fontes": [
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130",

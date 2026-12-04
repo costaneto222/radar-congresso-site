@@ -3,7 +3,7 @@
  "casa": "camara",
  "data_iso": "2026-12-04",
  "materia": "PEC 34/2024",
- "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial.",
+ "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
  "resultado": "aprovado",
  "placar": {
   "sim": 448,
@@ -17,8 +17,118 @@
   "outros": 0,
   "total": 451
  },
- "orientacoes": [],
- "rebeldes": [],
+ "orientacoes": [
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Bl UniPpPsd...",
+   "orientacao": "Sim",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Fdr PSOL-REDE",
+   "orientacao": "Sim",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Fdr PT-PCdoB-PV",
+   "orientacao": "",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Governo",
+   "orientacao": "",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Maioria",
+   "orientacao": "",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Minoria",
+   "orientacao": "",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "Oposição",
+   "orientacao": "",
+   "tipo": "B"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "AVANTE",
+   "orientacao": "",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "MISSÃO",
+   "orientacao": "",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "NOVO",
+   "orientacao": "Sim",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "PDT",
+   "orientacao": "",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "PL",
+   "orientacao": "Sim",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "PRD",
+   "orientacao": "",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "PSB",
+   "orientacao": "",
+   "tipo": "P"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "bancada": "SOLIDARIEDADE",
+   "orientacao": "",
+   "tipo": "P"
+  }
+ ],
+ "rebeldes": [
+  {
+   "parlamentar_id": "camara:220654",
+   "nome": "Delegado Paulo Bilynskyj",
+   "partido": "PL",
+   "uf": "SP",
+   "voto": "Não",
+   "orientacao": "Sim",
+   "bancada": "PL"
+  },
+  {
+   "parlamentar_id": "camara:165470",
+   "nome": "Rodrigo Valadares",
+   "partido": "PL",
+   "uf": "SE",
+   "voto": "Não",
+   "orientacao": "Sim",
+   "bancada": "PL"
+  }
+ ],
  "nao_registrados": [
   {
    "votacao_id": "camara:2458742-130",
