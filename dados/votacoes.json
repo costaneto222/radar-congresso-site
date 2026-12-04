@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2458742-139",
+  "casa": "camara",
+  "data_iso": "2026-12-04",
+  "materia": "PEC 34/2024",
+  "titulo": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-04T12:47:02"
+ },
+ {
+  "id": "camara:2458742-137",
+  "casa": "camara",
+  "data_iso": "2026-12-04",
+  "materia": "PEC 34/2024",
+  "titulo": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 465,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 465
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-04T12:47:03"
+ },
+ {
   "id": "camara:2458742-136",
   "casa": "camara",
   "data_iso": "2026-12-04",
@@ -51,8 +95,8 @@
   "titulo": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 448,
+   "nao": 3,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
@@ -60,9 +104,9 @@
    "ausencia_justificada": 0,
    "nao_compareceu": 0,
    "outros": 0,
-   "total": 0
+   "total": 451
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-04T12:02:05"
  },
  {

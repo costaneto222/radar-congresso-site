@@ -3,6 +3,137 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2458742-137",
+   "slug": "camara-2458742-137",
+   "arquivo": "data/analises/camara-2458742-137.json",
+   "titulo": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2458742-137.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-04",
+    "materia": "PEC 34/2024",
+    "ementa_materia": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+    "descricao_oficial_da_votacao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+    "objeto_votado": "RPD 14/0: Requerimento de Adiamento da Discussão - PEC 34/2024 Turno 2",
+    "contexto_extra": "Votação em segundo turno.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 465,
+     "nao": 0,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 465
+    },
+    "nao_votaram": {
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 50
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+    ]
+   }
+  },
+  {
+   "votacao_id": "camara:2458742-130",
+   "slug": "camara-2458742-130",
+   "arquivo": "data/analises/camara-2458742-130.json",
+   "titulo": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2458742-130.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-04",
+    "materia": "PEC 34/2024",
+    "ementa_materia": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+    "descricao_oficial_da_votacao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial.",
+    "objeto_votado": "RPD 14/0: Requerimento de Adiamento da Discussão - PEC 34/2024 Turno 2",
+    "contexto_extra": "Votação em primeiro turno.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 448,
+     "nao": 3,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 451
+    },
+    "nao_votaram": {
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 64
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2562481-46",
    "slug": "camara-2562481-46",
    "arquivo": "data/analises/camara-2562481-46.json",
