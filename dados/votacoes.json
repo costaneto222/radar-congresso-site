@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:582806-152",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 5875/2013",
+  "titulo": "Determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS)",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T20:32:01"
+ },
+ {
+  "id": "camara:582806-150",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 5875/2013",
+  "titulo": "Determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS)",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T20:32:03"
+ },
+ {
+  "id": "camara:582806-147",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 5875/2013",
+  "titulo": "Determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS)",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T20:32:04"
+ },
+ {
+  "id": "camara:2590570-8",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 3269/2025",
+  "titulo": "Tempo de descanso dos motoristas profissionais e para estabelecer novo meio de aferição dos tempos de direção",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T20:32:06"
+ },
+ {
   "id": "camara:2659341-7",
   "casa": "camara",
   "data_iso": "2026-12-08",
