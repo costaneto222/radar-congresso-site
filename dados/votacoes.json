@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2215994-91",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 4558/2019",
+  "titulo": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe sobre a atenção e os…",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T20:47:01"
+ },
+ {
   "id": "camara:582806-152",
   "casa": "camara",
   "data_iso": "2026-12-08",
