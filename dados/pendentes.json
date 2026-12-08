@@ -3,6 +3,146 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2662802-8",
+   "slug": "camara-2662802-8",
+   "arquivo": "data/analises/camara-2662802-8.json",
+   "titulo": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2662802-8.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-08",
+    "materia": "PL 6155/2026",
+    "ementa_materia": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "descricao_oficial_da_votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475.",
+    "objeto_votado": "REQ 4638/2026: Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 6.155, de 2026.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 318,
+     "nao": 153,
+     "abstencao": 4,
+     "obstrucao": 0,
+     "total": 475
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 39
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Altineu Côrtes",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Felipe Carreras",
+      "partido": "PSB",
+      "uf": "PE",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Júnior Mano",
+      "partido": "PSB",
+      "uf": "CE",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Juliana Cardoso",
+      "partido": "PT",
+      "uf": "SP",
+      "voto": "Não",
+      "orientacao": "Sim"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662802-8",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662802-8/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2458742-137",
    "slug": "camara-2458742-137",
    "arquivo": "data/analises/camara-2458742-137.json",

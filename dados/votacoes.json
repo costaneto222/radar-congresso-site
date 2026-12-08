@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2659341-7",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "MSC 513/2026",
+  "titulo": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T20:02:02"
+ },
+ {
   "id": "camara:2662639-14",
   "casa": "camara",
   "data_iso": "2026-12-08",
@@ -117,18 +139,18 @@
   "titulo": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços…",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
-   "abstencao": 0,
+   "sim": 318,
+   "nao": 153,
+   "abstencao": 4,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
+   "presidencia": 1,
    "ausencia_justificada": 0,
    "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "outros": 1,
+   "total": 475
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-08T19:47:09"
  },
  {
