@@ -211,6 +211,14 @@
   },
   {
    "votacao_id": "camara:2636164-37",
+   "parlamentar_id": "camara:233218",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Nelinho Freitas",
+   "partido": "MDB",
+   "uf": "CE"
+  },
+  {
+   "votacao_id": "camara:2636164-37",
    "parlamentar_id": "camara:153423",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Renilce Nicodemos",
