@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2661366-8",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 657/2025",
+  "titulo": "Dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-09T18:17:01"
+ },
+ {
   "id": "camara:2476625-61",
   "casa": "camara",
   "data_iso": "2026-12-08",
