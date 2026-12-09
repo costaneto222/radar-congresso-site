@@ -1,0 +1,26 @@
+{
+ "id": "camara:2361928-81",
+ "casa": "camara",
+ "data_iso": "2026-12-08",
+ "materia": "PL 2525/2023",
+ "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.525, de 2023, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2361928-81",
+ "analise": null
+}

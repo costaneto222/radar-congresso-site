@@ -1,5 +1,71 @@
 [
  {
+  "id": "camara:2476625-58",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 4734/2024",
+  "titulo": "Opção de cancelamento imediato em contratos de adesão com renovação automática",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:47:01"
+ },
+ {
+  "id": "camara:2361928-84",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 2525/2023",
+  "titulo": "Institui a Política de Convivência com a Seca Nordestina",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:47:03"
+ },
+ {
+  "id": "camara:2361928-81",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 2525/2023",
+  "titulo": "Institui a Política de Convivência com a Seca Nordestina",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:47:04"
+ },
+ {
   "id": "camara:2661968-8",
   "casa": "camara",
   "data_iso": "2026-12-08",
