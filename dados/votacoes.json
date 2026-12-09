@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2661968-8",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 3485/2024",
+  "titulo": "Cria e regulamenta a profissão de Brigadista Florestal",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:17:04"
+ },
+ {
+  "id": "camara:2458624-18",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 3621/2024",
+  "titulo": "Criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:17:01"
+ },
+ {
+  "id": "camara:2458624-17",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 3621/2024",
+  "titulo": "Criação, regulamentação e medidas de valorização, proteção e promoção da profissão de Brigadistas Florestais",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:17:03"
+ },
+ {
+  "id": "camara:2310535-107",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 4309/2021",
+  "titulo": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:17:06"
+ },
+ {
+  "id": "camara:2310535-104",
+  "casa": "camara",
+  "data_iso": "2026-12-08",
+  "materia": "PL 4309/2021",
+  "titulo": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-08T21:17:07"
+ },
+ {
   "id": "camara:2215994-91",
   "casa": "camara",
   "data_iso": "2026-12-08",
