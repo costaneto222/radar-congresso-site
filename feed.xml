@@ -5,7 +5,17 @@
   <link href="https://costaneto222.github.io/radar-congresso-site/feed.xml" rel="self"/>
   <link href="https://costaneto222.github.io/radar-congresso-site/"/>
   <id>https://costaneto222.github.io/radar-congresso-site/</id>
-  <updated>2026-12-10T13:03:37-03:00</updated>
+  <updated>2026-12-10T13:18:40-03:00</updated>
+  <entry>
+    <title>[Senado] PEC do ajuste fiscal — Mudança na Constituição aprovada em 2º turno</title>
+    <link href="https://costaneto222.github.io/radar-congresso-site/votacao/senado-7127.html"/>
+    <id>https://costaneto222.github.io/radar-congresso-site/votacao/senado-7127.html</id>
+    <updated>2026-12-10T13:18:40-03:00</updated>
+    <published>2026-12-10T13:18:40-03:00</published>
+    <summary type="html">Senado, sessão de 10/12/2026, aprovado.
+Votação simbólica.Mudança na Constituição aprovada em 2º turno: Segundo e último turno nesta Casa. Se aprovada, a mudança na Constituição segue para a outra Casa ou para promulgação.
+Registro oficial: Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer da Comissão Diretora (2º Turno)</summary>
+  </entry>
   <entry>
     <title>[Senado] PEC do ajuste fiscal — Mudança na Constituição aprovada em 1º turno</title>
     <link href="https://costaneto222.github.io/radar-congresso-site/votacao/senado-7126.html"/>
@@ -495,15 +505,5 @@ Registro oficial: Aprovado o Substitutivo ao Projeto de Lei nº 5.875, de 2013, 
     <summary type="html">Câmara, sessão de 08/12/2026, rejeitado.
 Votação simbólica.Urgência rejeitada: Pedido para o projeto pular etapas e ser votado mais rápido no Plenário. Não decide o conteúdo.
 Registro oficial: Rejeitado o Requerimento de Urgência (Art. 155 do RICD).</summary>
-  </entry>
-  <entry>
-    <title>[Câmara] Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos… — Urgência aprovada</title>
-    <link href="https://costaneto222.github.io/radar-congresso-site/votacao/camara-2659341-7.html"/>
-    <id>https://costaneto222.github.io/radar-congresso-site/votacao/camara-2659341-7.html</id>
-    <updated>2026-12-08T20:02:02-03:00</updated>
-    <published>2026-12-08T20:02:02-03:00</published>
-    <summary type="html">Câmara, sessão de 08/12/2026, aprovado.
-Votação simbólica.Urgência aprovada: Pedido para o projeto pular etapas e ser votado mais rápido no Plenário. Não decide o conteúdo.
-Registro oficial: Aprovado o Requerimento de Urgência (Art. 155 do RICD).</summary>
   </entry>
 </feed>
