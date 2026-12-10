@@ -7,18 +7,18 @@
   "titulo": "PEC do ajuste fiscal",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 66,
+   "nao": 8,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 2,
+   "nao_compareceu": 4,
+   "outros": 7,
+   "total": 74
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-10T13:18:40"
  },
  {
@@ -29,18 +29,18 @@
   "titulo": "PEC do ajuste fiscal",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 68,
+   "nao": 7,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 2,
+   "nao_compareceu": 3,
+   "outros": 6,
+   "total": 75
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-10T13:03:37"
  },
  {
