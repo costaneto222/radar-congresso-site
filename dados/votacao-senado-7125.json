@@ -1,0 +1,26 @@
+{
+ "id": "senado:7125",
+ "casa": "senado",
+ "data_iso": "2026-12-09",
+ "materia": "PEC 26/2026",
+ "descricao": "Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594192",
+ "analise": null
+}
