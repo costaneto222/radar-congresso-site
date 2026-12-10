@@ -3,6 +3,237 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2662639-49",
+   "slug": "camara-2662639-49",
+   "arquivo": "data/analises/camara-2662639-49.json",
+   "titulo": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2662639-49.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-09",
+    "materia": "PL 6155/2026",
+    "ementa_materia": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "descricao_oficial_da_votacao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485.",
+    "objeto_votado": "PRLE 1/0: Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "contexto_extra": "Votação em turno único.\nParecer às Emendas de Plenário proferido pelo Relator Dep. Claudio Cajado (PP/BA) pela:\r\n• Comissão de Comunicação, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela sua rejeição.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 361,
+     "nao": 122,
+     "abstencao": 2,
+     "obstrucao": 0,
+     "total": 485
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 29
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "André Ferreira",
+      "partido": "PL",
+      "uf": "PE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Capitão Alden",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carla Dickson",
+      "partido": "PL",
+      "uf": "RN",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Detinha",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Josimar Maranhãozinho",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Luiz Carlos Motta",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL",
+      "uf": "GO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marcelo Álvaro Antônio",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Matheus Noronha",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Mauricio do Vôlei",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Pastor Gil",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Roberta Roma",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Rodrigo Valadares",
+      "partido": "PL",
+      "uf": "SE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Rodrigo da Zaeli",
+      "partido": "PL",
+      "uf": "MT",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Carvalho",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Gurgel",
+      "partido": "PL",
+      "uf": "AP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639"
+    ]
+   }
+  },
+  {
    "votacao_id": "senado:7125",
    "slug": "senado-7125",
    "arquivo": "data/analises/senado-7125.json",
