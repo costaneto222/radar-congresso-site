@@ -271,18 +271,18 @@
   "titulo": "PEC do ajuste fiscal",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 52,
+   "nao": 23,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 2,
+   "nao_compareceu": 3,
+   "outros": 6,
+   "total": 75
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-09T21:02:50"
  },
  {

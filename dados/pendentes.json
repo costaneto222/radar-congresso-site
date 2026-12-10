@@ -3,6 +3,42 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "senado:7125",
+   "slug": "senado-7125",
+   "arquivo": "data/analises/senado-7125.json",
+   "titulo": "PEC do ajuste fiscal",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7125.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-09",
+    "materia": "PEC 26/2026",
+    "ementa_materia": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+    "descricao_oficial_da_votacao": "Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria.",
+    "objeto_votado": "Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 52,
+     "nao": 23,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 75
+    },
+    "nao_votaram": {
+     "Não compareceu": 3,
+     "Ausência com justificativa oficial": 2,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594192",
+     "https://legis.senado.leg.br/dadosabertos/processo/9149935"
+    ]
+   }
+  },
+  {
    "votacao_id": "senado:7124",
    "slug": "senado-7124",
    "arquivo": "data/analises/senado-7124.json",
