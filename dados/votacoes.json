@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2661831-8",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 5049/2025",
+  "titulo": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:17:01"
+ },
+ {
+  "id": "camara:2662729-8",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 5325/2026",
+  "titulo": "Tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:17:03"
+ },
+ {
   "id": "camara:2662338-8",
   "casa": "camara",
   "data_iso": "2026-12-09",
