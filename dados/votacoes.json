@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2662338-8",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 4794/2020",
+  "titulo": "Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:02:02"
+ },
+ {
+  "id": "camara:2661355-11",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 6063/2026",
+  "titulo": "Determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:02:03"
+ },
+ {
+  "id": "camara:2660852-8",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 1993/2021",
+  "titulo": "Método de esterilização de caninos e felinos domésticos de vida livre",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:02:05"
+ },
+ {
+  "id": "camara:2476909-51",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 4754/2024",
+  "titulo": "Prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:02:06"
+ },
+ {
+  "id": "camara:2476909-48",
+  "casa": "camara",
+  "data_iso": "2026-12-09",
+  "materia": "PL 4754/2024",
+  "titulo": "Prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-10T00:02:08"
+ },
+ {
   "id": "camara:2650051-30",
   "casa": "camara",
   "data_iso": "2026-12-09",
