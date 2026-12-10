@@ -7,18 +7,18 @@
   "titulo": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços…",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 47,
+   "nao": 25,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 1,
+   "nao_compareceu": 7,
+   "outros": 9,
+   "total": 72
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-10T16:48:27"
  },
  {

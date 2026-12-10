@@ -3,6 +3,42 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "senado:7128",
+   "slug": "senado-7128",
+   "arquivo": "data/analises/senado-7128.json",
+   "titulo": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7128.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-10",
+    "materia": "PL 6155/2026",
+    "ementa_materia": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "descricao_oficial_da_votacao": "Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques.",
+    "objeto_votado": "Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 47,
+     "nao": 25,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 72
+    },
+    "nao_votaram": {
+     "Ausência com justificativa oficial": 1,
+     "Não compareceu": 7,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=608446",
+     "https://legis.senado.leg.br/dadosabertos/processo/9153277"
+    ]
+   }
+  },
+  {
    "votacao_id": "senado:7127",
    "slug": "senado-7127",
    "arquivo": "data/analises/senado-7127.json",
