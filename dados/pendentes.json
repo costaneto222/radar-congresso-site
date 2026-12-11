@@ -3,6 +3,314 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2119881-463",
+   "slug": "camara-2119881-463",
+   "arquivo": "data/analises/camara-2119881-463.json",
+   "titulo": "Seguridade social, estabelece regras de transição",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2119881-463.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-11",
+    "materia": "PEC 287/2016",
+    "ementa_materia": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+    "descricao_oficial_da_votacao": "Mantido o texto.",
+    "objeto_votado": "DTQ 25/0: Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+    "contexto_extra": "Votação do DTQ 19 (Fdr PSOL-REDE): Destaque para Votação em Separado do inciso VI do § 21 do art. 166 da Constituição Federal, constante do art. 1º da PEC nº 26/2026, com vistas à sua supressão - 2º Turno. (161, I)\nApresentação do Requerimento n. 6072/2017, pela Deputada Professora Dorinha Seabra Rezende (DEM-TO), que: \"Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016\".",
+    "resultado": "",
+    "placar": {
+     "sim": 342,
+     "nao": 145,
+     "abstencao": 3,
+     "obstrucao": 0,
+     "total": 490
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 26
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Liberado"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Alice Portugal",
+      "partido": "PCdoB",
+      "uf": "BA",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Daiana Santos",
+      "partido": "PCdoB",
+      "uf": "RS",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Daniel Almeida",
+      "partido": "PCdoB",
+      "uf": "BA",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Enfermeira Rejane",
+      "partido": "PCdoB",
+      "uf": "RJ",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Gervásio Maia",
+      "partido": "PCdoB",
+      "uf": "PB",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Inácio Arruda",
+      "partido": "PCdoB",
+      "uf": "CE",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Jandira Feghali",
+      "partido": "PCdoB",
+      "uf": "RJ",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Márcio Jerry",
+      "partido": "PCdoB",
+      "uf": "MA",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Orlando Silva",
+      "partido": "PCdoB",
+      "uf": "SP",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Professora Marcivania",
+      "partido": "PCdoB",
+      "uf": "AP",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Renildo Calheiros",
+      "partido": "PCdoB",
+      "uf": "PE",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Adilson Barroso",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "André Ferreira",
+      "partido": "PL",
+      "uf": "PE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Bia Kicis",
+      "partido": "PL",
+      "uf": "DF",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carla Dickson",
+      "partido": "PL",
+      "uf": "RN",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carlos Jordy",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Caroline de Toni",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Chris Tonietto",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Daniel Freitas",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Delegado Caveira",
+      "partido": "PL",
+      "uf": "PA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Detinha",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Filipe Barros",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Gustavo Gayer",
+      "partido": "PL",
+      "uf": "GO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Josimar Maranhãozinho",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Julia Zanatta",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Junio Amaral",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Luiz Carlos Motta",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2119881-459",
    "slug": "camara-2119881-459",
    "arquivo": "data/analises/camara-2119881-459.json",
@@ -5320,153 +5628,6 @@
     "fontes": [
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-41",
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-41/votos",
-     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655570"
-    ]
-   }
-  },
-  {
-   "votacao_id": "camara:2655570-39",
-   "slug": "camara-2655570-39",
-   "arquivo": "data/analises/camara-2655570-39.json",
-   "titulo": "Conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições…",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2655570-39.html",
-   "contexto": {
-    "casa": "Câmara dos Deputados",
-    "data_sessao": "2026-11-23",
-    "materia": "PLP 299/2026",
-    "ementa_materia": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
-    "descricao_oficial_da_votacao": "Aprovado o Projeto de Lei Complementar nº 299, de 2026, ressalvados os destaques. Sim: 353; Não: 128; Abstenção: 5; Total: 486.",
-    "objeto_votado": "PRLE 1/0: Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
-    "contexto_extra": "Votação em turno único.\nParecer às Emendas de Plenário proferido pelo Relator Dep. Mauro Benevides Filho (UNIÃO/CE) pela:\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela sua rejeição.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 353,
-     "nao": 128,
-     "abstencao": 5,
-     "obstrucao": 10,
-     "total": 486
-    },
-    "nao_votaram": {
-     "Presidiu (não vota)": 1,
-     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 11
-    },
-    "orientacoes": [
-     {
-      "bancada": "Bl UniPpPsd...",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Fdr PSOL-REDE",
-      "orientacao": "Obstrução"
-     },
-     {
-      "bancada": "Fdr PT-PCdoB-PV",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Governo",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Maioria",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Minoria",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "Oposição",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "AVANTE",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "MISSÃO",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "NOVO",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "PDT",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PL",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "PRD",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PSB",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "SOLIDARIEDADE",
-      "orientacao": "sem orientação"
-     }
-    ],
-    "contra_a_propria_bancada": [
-     {
-      "nome": "Cezinha de Madureira",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Detinha",
-      "partido": "PL",
-      "uf": "MA",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Josimar Maranhãozinho",
-      "partido": "PL",
-      "uf": "MA",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "João Carlos Bacelar",
-      "partido": "PL",
-      "uf": "BA",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Marcelo Álvaro Antônio",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Vinicius Carvalho",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Vinicius Gurgel",
-      "partido": "PL",
-      "uf": "AP",
-      "voto": "Sim",
-      "orientacao": "Não"
-     }
-    ],
-    "emendas": [],
-    "fontes": [
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-39",
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-39/votos",
      "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655570"
     ]
    }
