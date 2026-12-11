@@ -3,6 +3,230 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2119881-410",
+   "slug": "camara-2119881-410",
+   "arquivo": "data/analises/camara-2119881-410.json",
+   "titulo": "Seguridade social, estabelece regras de transição",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2119881-410.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-10",
+    "materia": "PEC 287/2016",
+    "ementa_materia": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+    "descricao_oficial_da_votacao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
+    "objeto_votado": "RPD 16/0: Requerimento de Encerramento da Discussão - Plenário - PEC 287/2016 Turno 1",
+    "contexto_extra": "Votação do DTQ 3 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque de Preferência da PEC 26/2026 apensada (161, IV).\nApresentação do Requerimento n. 6072/2017, pela Deputada Professora Dorinha Seabra Rezende (DEM-TO), que: \"Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016\".",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 339,
+     "nao": 102,
+     "abstencao": 0,
+     "obstrucao": 13,
+     "total": 441
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 62
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Obstrução"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Adilson Barroso",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "André Ferreira",
+      "partido": "PL",
+      "uf": "PE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carla Dickson",
+      "partido": "PL",
+      "uf": "RN",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Detinha",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Josimar Maranhãozinho",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Luiz Carlos Motta",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL",
+      "uf": "GO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marcelo Álvaro Antônio",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Matheus Noronha",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Mauricio do Vôlei",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Pastor Gil",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Roberto Monteiro Pai",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vermelho",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Carvalho",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Gurgel",
+      "partido": "PL",
+      "uf": "AP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+    ]
+   }
+  },
+  {
    "votacao_id": "senado:7128",
    "slug": "senado-7128",
    "arquivo": "data/analises/senado-7128.json",
