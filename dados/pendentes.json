@@ -3,6 +3,286 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2119881-412",
+   "slug": "camara-2119881-412",
+   "arquivo": "data/analises/camara-2119881-412.json",
+   "titulo": "Seguridade social, estabelece regras de transição",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2119881-412.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-10",
+    "materia": "PEC 287/2016",
+    "ementa_materia": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+    "descricao_oficial_da_votacao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques.",
+    "objeto_votado": "RPD 16/0: Requerimento de Encerramento da Discussão - Plenário - PEC 287/2016 Turno 1",
+    "contexto_extra": "Votação em primeiro turno.\nApresentação do Requerimento n. 6072/2017, pela Deputada Professora Dorinha Seabra Rezende (DEM-TO), que: \"Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016\".",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 356,
+     "nao": 116,
+     "abstencao": 3,
+     "obstrucao": 0,
+     "total": 475
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 41
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Adilson Barroso",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "André Ferreira",
+      "partido": "PL",
+      "uf": "PE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Capitão Alberto Neto",
+      "partido": "PL",
+      "uf": "AM",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carla Dickson",
+      "partido": "PL",
+      "uf": "RN",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Detinha",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Josimar Maranhãozinho",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Luiz Carlos Motta",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL",
+      "uf": "GO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marcelo Álvaro Antônio",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Matheus Noronha",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Mauricio do Vôlei",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Pastor Gil",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Roberta Roma",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Roberto Monteiro Pai",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Rodrigo Valadares",
+      "partido": "PL",
+      "uf": "SE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vermelho",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Carvalho",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Gurgel",
+      "partido": "PL",
+      "uf": "AP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Zé Vitor",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Lindbergh Farias",
+      "partido": "PT",
+      "uf": "RJ",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Natália Bonavides",
+      "partido": "PT",
+      "uf": "RN",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "André Janones",
+      "partido": "REDE",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marina Silva",
+      "partido": "REDE",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2119881-410",
    "slug": "camara-2119881-410",
    "arquivo": "data/analises/camara-2119881-410.json",
@@ -4113,42 +4393,6 @@
     "fontes": [
      "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594175",
      "https://legis.senado.leg.br/dadosabertos/processo/9101131"
-    ]
-   }
-  },
-  {
-   "votacao_id": "senado:7113",
-   "slug": "senado-7113",
-   "arquivo": "data/analises/senado-7113.json",
-   "titulo": "Acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e…",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7113.html",
-   "contexto": {
-    "casa": "Senado Federal",
-    "data_sessao": "2026-11-10",
-    "materia": "PLP 109/2025",
-    "ementa_materia": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do § 1º do art. 145 da Constituição Federal.",
-    "descricao_oficial_da_votacao": "Votação nominal do Projeto de Lei Complementar nº 109, de 2025, nos termos dos pareceres.",
-    "objeto_votado": "Votação nominal do Projeto de Lei Complementar nº 109, de 2025, nos termos dos pareceres.",
-    "contexto_extra": "",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 72,
-     "nao": 0,
-     "abstencao": 0,
-     "obstrucao": 0,
-     "total": 72
-    },
-    "nao_votaram": {
-     "Ausência com justificativa oficial": 6,
-     "Presente, não registrou voto": 2,
-     "Presidiu (não vota)": 1
-    },
-    "orientacoes": [],
-    "contra_a_propria_bancada": [],
-    "emendas": [],
-    "fontes": [
-     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594172",
-     "https://legis.senado.leg.br/dadosabertos/processo/9031010"
     ]
    }
   }
