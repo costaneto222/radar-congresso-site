@@ -1,0 +1,26 @@
+{
+ "id": "camara:2119881-436",
+ "casa": "camara",
+ "data_iso": "2026-12-11",
+ "materia": "PEC 287/2016",
+ "descricao": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436",
+ "analise": null
+}
