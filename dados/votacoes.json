@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:2662728-10",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "PL 6147/2026",
+  "titulo": "Incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-11T14:17:01"
+ },
+ {
+  "id": "camara:2661296-10",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "PL 6059/2026",
+  "titulo": "Medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-11T14:17:03"
+ },
+ {
+  "id": "camara:2631193-22",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "MSC 513/2026",
+  "titulo": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-11T14:17:04"
+ },
+ {
+  "id": "camara:2631193-20",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "MSC 513/2026",
+  "titulo": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-11T14:17:06"
+ },
+ {
   "id": "camara:2119881-465",
   "casa": "camara",
   "data_iso": "2026-12-11",
