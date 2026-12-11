@@ -309,6 +309,14 @@
   },
   {
    "votacao_id": "camara:2662639-49",
+   "parlamentar_id": "camara:238160",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Moaceny Félix",
+   "partido": "MDB",
+   "uf": "CE"
+  },
+  {
+   "votacao_id": "camara:2662639-49",
    "parlamentar_id": "camara:233218",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Nelinho Freitas",
@@ -386,6 +394,14 @@
    "nome": "Gilberto Nascimento",
    "partido": "PODE",
    "uf": "SP"
+  },
+  {
+   "votacao_id": "camara:2662639-49",
+   "parlamentar_id": "camara:160541",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Arthur Lira",
+   "partido": "PP",
+   "uf": "AL"
   },
   {
    "votacao_id": "camara:2662639-49",
