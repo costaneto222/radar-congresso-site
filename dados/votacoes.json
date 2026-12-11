@@ -7,18 +7,18 @@
   "titulo": "Seguridade social, estabelece regras de transição",
   "resultado": "",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 360,
+   "nao": 104,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
+   "presidencia": 1,
    "ausencia_justificada": 0,
    "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "outros": 1,
+   "total": 464
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-11T13:17:01"
  },
  {
