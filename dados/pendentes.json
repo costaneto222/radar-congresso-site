@@ -3,6 +3,286 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2119881-454",
+   "slug": "camara-2119881-454",
+   "arquivo": "data/analises/camara-2119881-454.json",
+   "titulo": "Seguridade social, estabelece regras de transição",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2119881-454.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-11",
+    "materia": "PEC 287/2016",
+    "ementa_materia": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+    "descricao_oficial_da_votacao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
+    "objeto_votado": "DTQ 25/0: Destaque para Votação em Separado - PEC 287/2016 Turno 2",
+    "contexto_extra": "Votação em segundo turno.\nApresentação do Requerimento n. 6072/2017, pela Deputada Professora Dorinha Seabra Rezende (DEM-TO), que: \"Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016\".",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 362,
+     "nao": 121,
+     "abstencao": 2,
+     "obstrucao": 0,
+     "total": 485
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 31
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Adilson Barroso",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "André Ferreira",
+      "partido": "PL",
+      "uf": "PE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Capitão Alberto Neto",
+      "partido": "PL",
+      "uf": "AM",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carla Dickson",
+      "partido": "PL",
+      "uf": "RN",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Detinha",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Josimar Maranhãozinho",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Luiz Carlos Motta",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL",
+      "uf": "GO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marcelo Álvaro Antônio",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Matheus Noronha",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Mauricio do Vôlei",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Pastor Gil",
+      "partido": "PL",
+      "uf": "MA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Roberta Roma",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vermelho",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Carvalho",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vinicius Gurgel",
+      "partido": "PL",
+      "uf": "AP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Zé Vitor",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Erika Kokay",
+      "partido": "PT",
+      "uf": "DF",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Jorge Solla",
+      "partido": "PT",
+      "uf": "BA",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Lindbergh Farias",
+      "partido": "PT",
+      "uf": "RJ",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Natália Bonavides",
+      "partido": "PT",
+      "uf": "RN",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "André Janones",
+      "partido": "REDE",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marina Silva",
+      "partido": "REDE",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2119881"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2119881-433",
    "slug": "camara-2119881-433",
    "arquivo": "data/analises/camara-2119881-433.json",
@@ -5055,41 +5335,6 @@
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655708-8",
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655708-8/votos",
      "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655570"
-    ]
-   }
-  },
-  {
-   "votacao_id": "senado:7120",
-   "slug": "senado-7120",
-   "arquivo": "data/analises/senado-7120.json",
-   "titulo": "Ajuste fiscal",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7120.html",
-   "contexto": {
-    "casa": "Senado Federal",
-    "data_sessao": "2026-11-18",
-    "materia": "PLP 299/2026",
-    "ementa_materia": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico; e dá outras providências.",
-    "descricao_oficial_da_votacao": "Votação nominal das Emendas, subemenda e adequações redacionais do Relator, em turno suplementar, nos termos do parecer.",
-    "objeto_votado": "Votação nominal das Emendas, subemenda e adequações redacionais do Relator, em turno suplementar, nos termos do parecer.",
-    "contexto_extra": "",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 69,
-     "nao": 2,
-     "abstencao": 1,
-     "obstrucao": 0,
-     "total": 72
-    },
-    "nao_votaram": {
-     "Presente, não registrou voto": 8,
-     "Presidiu (não vota)": 1
-    },
-    "orientacoes": [],
-    "contra_a_propria_bancada": [],
-    "emendas": [],
-    "fontes": [
-     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594179",
-     "https://legis.senado.leg.br/dadosabertos/processo/9127383"
     ]
    }
   }
