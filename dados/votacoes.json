@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2119881-459",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "PEC 287/2016",
+  "titulo": "Seguridade social, estabelece regras de transição",
+  "resultado": "",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-11T13:17:01"
+ },
+ {
+  "id": "camara:2119881-457",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "PEC 287/2016",
+  "titulo": "Seguridade social, estabelece regras de transição",
+  "resultado": "",
+  "placar": {
+   "sim": 14,
+   "nao": 418,
+   "abstencao": 1,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 433
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-11T13:17:03"
+ },
+ {
   "id": "camara:2119881-454",
   "casa": "camara",
   "data_iso": "2026-12-11",
