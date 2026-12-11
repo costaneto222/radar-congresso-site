@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2660033-11",
+  "casa": "camara",
+  "data_iso": "2026-12-11",
+  "materia": "PL 5294/2025",
+  "titulo": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-11T10:47:01"
+ },
+ {
   "id": "camara:2662639-116",
   "casa": "camara",
   "data_iso": "2026-12-10",
