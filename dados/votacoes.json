@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2615671-28",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PDL 244/2026",
+  "titulo": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T20:02:02"
+ },
+ {
+  "id": "camara:2615671-26",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PDL 244/2026",
+  "titulo": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T20:02:03"
+ },
+ {
+  "id": "camara:2612008-27",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PDL 157/2026",
+  "titulo": "Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Finlândia sobre Troca e Proteção Mútua de…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T20:02:05"
+ },
+ {
+  "id": "camara:2612008-25",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PDL 157/2026",
+  "titulo": "Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Finlândia sobre Troca e Proteção Mútua de…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T20:02:06"
+ },
+ {
+  "id": "camara:2589379-29",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PDL 1029/2025",
+  "titulo": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T20:02:08"
+ },
+ {
   "id": "camara:2602370-58",
   "casa": "camara",
   "data_iso": "2026-12-14",
@@ -20,6 +130,28 @@
   },
   "nominal": false,
   "primeiro_visto_em": "2026-12-14T19:47:01"
+ },
+ {
+  "id": "camara:2589379-27",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PDL 1029/2025",
+  "titulo": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T20:02:11"
  },
  {
   "id": "camara:2476576-50",
