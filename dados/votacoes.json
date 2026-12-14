@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2602370-58",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PL 464/2026",
+  "titulo": "Responsabilização por interdição abusiva",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T19:47:01"
+ },
+ {
+  "id": "camara:2476576-50",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PL 4724/2024",
+  "titulo": "Prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T19:47:03"
+ },
+ {
+  "id": "camara:2412504-80",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PL 5974/2023",
+  "titulo": "Permissão de reprodução adaptada de obras para pessoas com deficiência intelectual",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T19:47:04"
+ },
+ {
+  "id": "camara:2238560-63",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PL 565/2020",
+  "titulo": "Ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T19:47:06"
+ },
+ {
+  "id": "camara:2153731-65",
+  "casa": "camara",
+  "data_iso": "2026-12-14",
+  "materia": "PL 8754/2017",
+  "titulo": "Uso e a proteção do emblema da cruz vermelha, do crescente vermelho e do cristal vermelho, em conformidade com o direito internacional humanitário",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-14T19:47:07"
+ },
+ {
   "id": "camara:2662728-10",
   "casa": "camara",
   "data_iso": "2026-12-11",
