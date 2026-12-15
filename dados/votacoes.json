@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2660024-29",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PLP 321/2026",
+  "titulo": "Elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no…",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 102,
+   "nao": 326,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 428
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-15T20:17:02"
+ },
+ {
+  "id": "camara:2660024-26",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PLP 321/2026",
+  "titulo": "Elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 361,
+   "nao": 105,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 466
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-15T20:17:03"
+ },
+ {
   "id": "camara:2515664-49",
   "casa": "camara",
   "data_iso": "2026-12-15",
