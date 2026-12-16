@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:2666639-19",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 6339/2026",
+  "titulo": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T15:32:05"
+ },
+ {
+  "id": "camara:2666639-17",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 6339/2026",
+  "titulo": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T15:32:07"
+ },
+ {
+  "id": "camara:2617268-53",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1893/2026",
+  "titulo": "Negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T15:32:08"
+ },
+ {
+  "id": "camara:2617268-51",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1893/2026",
+  "titulo": "Negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11…",
+  "resultado": "",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T15:32:10"
+ },
+ {
+  "id": "camara:2617268-47",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1893/2026",
+  "titulo": "Negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T15:32:11"
+ },
+ {
   "id": "camara:2234260-210",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -29,18 +139,18 @@
   "titulo": "Institui o Estatuto do Aprendiz",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 243,
+   "nao": 155,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
+   "presidencia": 1,
    "ausencia_justificada": 0,
    "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "outros": 1,
+   "total": 398
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-16T14:47:08"
  },
  {
