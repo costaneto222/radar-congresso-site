@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2617268-38",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 1893/2026",
+  "titulo": "Negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:32:01"
+ },
+ {
   "id": "camara:2647154-47",
   "casa": "camara",
   "data_iso": "2026-12-15",
@@ -350,6 +372,28 @@
   },
   "nominal": false,
   "primeiro_visto_em": "2026-12-15T19:02:03"
+ },
+ {
+  "id": "senado:7129",
+  "casa": "senado",
+  "data_iso": "2026-12-15",
+  "materia": "PL 2720/2023",
+  "titulo": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:32:43"
  },
  {
   "id": "camara:2615671-28",

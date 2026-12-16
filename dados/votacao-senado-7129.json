@@ -1,0 +1,26 @@
+{
+ "id": "senado:7129",
+ "casa": "senado",
+ "data_iso": "2026-12-15",
+ "materia": "PL 2720/2023",
+ "descricao": "Votação nominal da Emenda nº 8 (Substitutivo), nos termos do último parecer de Plenário, ao Projeto de Lei nº 2.720, de 2023.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594195",
+ "analise": null
+}
