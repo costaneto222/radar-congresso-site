@@ -1,11 +1,11 @@
 [
  {
-  "id": "camara:2647154-30",
+  "id": "camara:2647154-36",
   "casa": "camara",
   "data_iso": "2026-12-15",
   "materia": "MPV 1393/2026",
   "titulo": "Instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de…",
-  "resultado": "aprovado",
+  "resultado": "",
   "placar": {
    "sim": 0,
    "nao": 0,
@@ -19,6 +19,50 @@
    "total": 0
   },
   "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:02:01"
+ },
+ {
+  "id": "camara:2647154-33",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "MPV 1393/2026",
+  "titulo": "Instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de…",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:02:03"
+ },
+ {
+  "id": "camara:2647154-30",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "MPV 1393/2026",
+  "titulo": "Instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 365,
+   "nao": 105,
+   "abstencao": 1,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 471
+  },
+  "nominal": true,
   "primeiro_visto_em": "2026-12-15T20:47:01"
  },
  {

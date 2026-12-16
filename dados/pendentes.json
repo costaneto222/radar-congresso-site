@@ -3,6 +3,146 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2647154-30",
+   "slug": "camara-2647154-30",
+   "arquivo": "data/analises/camara-2647154-30.json",
+   "titulo": "Instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2647154-30.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-15",
+    "materia": "MPV 1393/2026",
+    "ementa_materia": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+    "descricao_oficial_da_votacao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+    "objeto_votado": "RPD 11/0: Votação Nominal do Destaque para Votação em Separado - MPV 1393/2026-Destaque para Votação em Separado - MPV 1393/2026",
+    "contexto_extra": "Votação, quanto ao mérito, em turno único.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 365,
+     "nao": 105,
+     "abstencao": 1,
+     "obstrucao": 0,
+     "total": 471
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 45
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "Sim"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Dani Cunha",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Luiz Carlos Motta",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Rodrigo Valadares",
+      "partido": "PL",
+      "uf": "SE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Vermelho",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Zucco",
+      "partido": "PL",
+      "uf": "RS",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Eduardo Velloso",
+      "partido": "SOLIDARIEDADE",
+      "uf": "AC",
+      "voto": "Não",
+      "orientacao": "Sim"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-30",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-30/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647154"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2660024-36",
    "slug": "camara-2660024-36",
    "arquivo": "data/analises/camara-2660024-36.json",
@@ -5446,160 +5586,6 @@
     "fontes": [
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-53",
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-53/votos",
-     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655570"
-    ]
-   }
-  },
-  {
-   "votacao_id": "camara:2655570-50",
-   "slug": "camara-2655570-50",
-   "arquivo": "data/analises/camara-2655570-50.json",
-   "titulo": "Conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições…",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2655570-50.html",
-   "contexto": {
-    "casa": "Câmara dos Deputados",
-    "data_sessao": "2026-11-23",
-    "materia": "PLP 299/2026",
-    "ementa_materia": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
-    "descricao_oficial_da_votacao": "Rejeitada a Emenda de Plenário nº 38. Sim: 172; Não: 282; Abstenção: 2; Total: 456.",
-    "objeto_votado": "PRLE 1/0: Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
-    "contexto_extra": "Votação do DTQ 7 (PL): Destaque de Emenda de Plenário nº 38, apresentada ao PLP 299/2026 (161, II).\nParecer às Emendas de Plenário proferido pelo Relator Dep. Mauro Benevides Filho (UNIÃO/CE) pela:\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela sua rejeição.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
-    "resultado": "rejeitado",
-    "placar": {
-     "sim": 172,
-     "nao": 282,
-     "abstencao": 2,
-     "obstrucao": 4,
-     "total": 456
-    },
-    "nao_votaram": {
-     "Presidiu (não vota)": 1,
-     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 47
-    },
-    "orientacoes": [
-     {
-      "bancada": "Bl UniPpPsd...",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "Fdr PSOL-REDE",
-      "orientacao": "Obstrução"
-     },
-     {
-      "bancada": "Fdr PT-PCdoB-PV",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "Governo",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "Maioria",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Minoria",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Oposição",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "AVANTE",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "MISSÃO",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "NOVO",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PDT",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PL",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PRD",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PSB",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "SOLIDARIEDADE",
-      "orientacao": "sem orientação"
-     }
-    ],
-    "contra_a_propria_bancada": [
-     {
-      "nome": "Detinha",
-      "partido": "PL",
-      "uf": "MA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Josimar Maranhãozinho",
-      "partido": "PL",
-      "uf": "MA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "João Carlos Bacelar",
-      "partido": "PL",
-      "uf": "BA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Marcelo Álvaro Antônio",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Vinicius Gurgel",
-      "partido": "PL",
-      "uf": "AP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Andreia Siqueira",
-      "partido": "PSB",
-      "uf": "PA",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Tabata Amaral",
-      "partido": "PSB",
-      "uf": "SP",
-      "voto": "Sim",
-      "orientacao": "Não"
-     },
-     {
-      "nome": "Lindbergh Farias",
-      "partido": "PT",
-      "uf": "RJ",
-      "voto": "Sim",
-      "orientacao": "Não"
-     }
-    ],
-    "emendas": [],
-    "fontes": [
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-50",
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655570-50/votos",
      "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655570"
     ]
    }
