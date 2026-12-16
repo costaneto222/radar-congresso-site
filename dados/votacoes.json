@@ -1,10 +1,10 @@
 [
  {
-  "id": "camara:2617268-38",
+  "id": "camara:2626137-55",
   "casa": "camara",
   "data_iso": "2026-12-15",
-  "materia": "PL 1893/2026",
-  "titulo": "Negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11…",
+  "materia": "PL 2493/2026",
+  "titulo": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
   "resultado": "aprovado",
   "placar": {
    "sim": 0,
@@ -19,6 +19,94 @@
    "total": 0
   },
   "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:47:01"
+ },
+ {
+  "id": "camara:2626137-52",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 2493/2026",
+  "titulo": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:47:03"
+ },
+ {
+  "id": "camara:2577143-70",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 5430/2025",
+  "titulo": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:47:04"
+ },
+ {
+  "id": "camara:2577143-67",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 5430/2025",
+  "titulo": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T21:47:06"
+ },
+ {
+  "id": "camara:2617268-38",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 1893/2026",
+  "titulo": "Negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 252,
+   "nao": 167,
+   "abstencao": 2,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 421
+  },
+  "nominal": true,
   "primeiro_visto_em": "2026-12-15T21:32:01"
  },
  {
@@ -381,18 +469,18 @@
   "titulo": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 42,
+   "nao": 30,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 2,
+   "nao_compareceu": 6,
+   "outros": 9,
+   "total": 72
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-15T21:32:43"
  },
  {
