@@ -1,5 +1,137 @@
 [
  {
+  "id": "camara:2572690-111",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T17:47:06"
+ },
+ {
+  "id": "camara:2572690-109",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T17:47:07"
+ },
+ {
+  "id": "camara:2572690-106",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T17:47:09"
+ },
+ {
+  "id": "camara:2572690-103",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T17:47:10"
+ },
+ {
+  "id": "camara:2572690-100",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T17:47:12"
+ },
+ {
+  "id": "camara:2572690-98",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T17:47:13"
+ },
+ {
   "id": "camara:2572690-92",
   "casa": "camara",
   "data_iso": "2026-12-16",
