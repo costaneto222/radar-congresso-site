@@ -3,6 +3,167 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2364109-60",
+   "slug": "camara-2364109-60",
+   "arquivo": "data/analises/camara-2364109-60.json",
+   "titulo": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2364109-60.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-16",
+    "materia": "PL 2720/2023",
+    "ementa_materia": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta.\n\n NOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para  prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+    "descricao_oficial_da_votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+    "objeto_votado": "PRLP 3/0: Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta. NOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+    "contexto_extra": "Votação do Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, com parecer pela aprovação.\nParecer ao Substitutivo do Senado Federal proferido pelo Relator Dep. Elmar Nascimento (UNIÃO/BA) pela:\r\n• Comissão de Defesa do Consumidor, que conclui pela aprovação do Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto na parte em que suprime a expressão “contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa” constante do art. 1º do texto aprovado pela Câmara dos Deputados, da qual conclui pela rejeição.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023; e, no mérito, pela sua aprovação, exceto na parte em que suprime a expressão “contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa” constante do art. 1º do texto aprovado pela Câmara dos Deputados, da qual conclui pela rejeição.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023; e, no mérito, pela sua aprovação, exceto na parte em que suprime a expressão “contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa” constante do art. 1º do texto aprovado pela Câmara dos Deputados, da qual conclui pela rejeição.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 410,
+     "nao": 19,
+     "abstencao": 7,
+     "obstrucao": 16,
+     "total": 436
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 64
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Obstrução"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Obstrução"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Obstrução"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "André Fernandes",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Cabo Gilberto Silva",
+      "partido": "PL",
+      "uf": "PB",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Carlos Jordy",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Dr. Fernando Máximo",
+      "partido": "PL",
+      "uf": "RO",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Marcos Pollon",
+      "partido": "PL",
+      "uf": "MS",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Sanderson",
+      "partido": "PL",
+      "uf": "RS",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Rodrigo Rollemberg",
+      "partido": "PSB",
+      "uf": "DF",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Dandara",
+      "partido": "PT",
+      "uf": "MG",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Bandeira de Mello",
+      "partido": "PV",
+      "uf": "RJ",
+      "voto": "Não",
+      "orientacao": "Sim"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2364109-60",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2364109-60/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2364109"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2234260-208",
    "slug": "camara-2234260-208",
    "arquivo": "data/analises/camara-2234260-208.json",
@@ -5345,43 +5506,6 @@
     "nao_votaram": {
      "Ausência com justificativa oficial": 6,
      "Presente, não registrou voto": 9,
-     "Não compareceu": 2,
-     "Presidiu (não vota)": 1
-    },
-    "orientacoes": [],
-    "contra_a_propria_bancada": [],
-    "emendas": [],
-    "fontes": [
-     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
-     "https://legis.senado.leg.br/dadosabertos/processo/8786193"
-    ]
-   }
-  },
-  {
-   "votacao_id": "senado:7121",
-   "slug": "senado-7121",
-   "arquivo": "data/analises/senado-7121.json",
-   "titulo": "PEC do Fundo Constitucional do DF",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7121.html",
-   "contexto": {
-    "casa": "Senado Federal",
-    "data_sessao": "2026-12-02",
-    "materia": "PEC 1/2025",
-    "ementa_materia": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
-    "descricao_oficial_da_votacao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
-    "objeto_votado": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
-    "contexto_extra": "",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 59,
-     "nao": 1,
-     "abstencao": 0,
-     "obstrucao": 0,
-     "total": 60
-    },
-    "nao_votaram": {
-     "Ausência com justificativa oficial": 7,
-     "Presente, não registrou voto": 11,
      "Não compareceu": 2,
      "Presidiu (não vota)": 1
     },

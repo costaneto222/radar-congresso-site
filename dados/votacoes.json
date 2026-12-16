@@ -1,5 +1,71 @@
 [
  {
+  "id": "camara:2364109-64",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2720/2023",
+  "titulo": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T19:17:06"
+ },
+ {
+  "id": "camara:2364109-62",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2720/2023",
+  "titulo": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de…",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T19:17:08"
+ },
+ {
+  "id": "camara:2364109-60",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2720/2023",
+  "titulo": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 410,
+   "nao": 19,
+   "abstencao": 7,
+   "obstrucao": 16,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 436
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-16T19:17:09"
+ },
+ {
   "id": "camara:2572690-119",
   "casa": "camara",
   "data_iso": "2026-12-16",
