@@ -1,5 +1,71 @@
 [
  {
+  "id": "camara:2331573-119",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1922/2022",
+  "titulo": "Garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:02:10"
+ },
+ {
+  "id": "camara:2331573-117",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1922/2022",
+  "titulo": "Garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:02:12"
+ },
+ {
+  "id": "camara:2331573-114",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1922/2022",
+  "titulo": "Garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:02:13"
+ },
+ {
   "id": "camara:2364109-64",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -18436,11 +18502,11 @@
   "primeiro_visto_em": "2026-12-15T19:02:03"
  },
  {
-  "id": "senado:7130",
+  "id": "senado:7131",
   "casa": "senado",
   "data_iso": "2026-12-15",
-  "materia": "PL 4675/2025",
-  "titulo": "Processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações…",
+  "materia": "PLP 45/2026",
+  "titulo": "Resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as…",
   "resultado": "aprovado",
   "placar": {
    "sim": 0,
@@ -18455,6 +18521,28 @@
    "total": 0
   },
   "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:35:29"
+ },
+ {
+  "id": "senado:7130",
+  "casa": "senado",
+  "data_iso": "2026-12-15",
+  "materia": "PL 4675/2025",
+  "titulo": "Processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 39,
+   "nao": 34,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 2,
+   "nao_compareceu": 5,
+   "outros": 8,
+   "total": 73
+  },
+  "nominal": true,
   "primeiro_visto_em": "2026-12-16T19:06:12"
  },
  {

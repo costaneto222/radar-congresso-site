@@ -1164,6 +1164,42 @@
    }
   },
   {
+   "votacao_id": "senado:7130",
+   "slug": "senado-7130",
+   "arquivo": "data/analises/senado-7130.json",
+   "titulo": "Processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7130.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-15",
+    "materia": "PL 4675/2025",
+    "ementa_materia": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a esses agentes e de criar a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica (Cade).",
+    "descricao_oficial_da_votacao": "Votação nominal do Projeto de Lei nº 4.675, de 2025, nos termos do parecer, ressalvados os destaques.",
+    "objeto_votado": "Votação nominal do Projeto de Lei nº 4.675, de 2025, nos termos do parecer, ressalvados os destaques.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 39,
+     "nao": 34,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 73
+    },
+    "nao_votaram": {
+     "Não compareceu": 5,
+     "Ausência com justificativa oficial": 2,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594195",
+     "https://legis.senado.leg.br/dadosabertos/processo/9151321"
+    ]
+   }
+  },
+  {
    "votacao_id": "senado:7129",
    "slug": "senado-7129",
    "arquivo": "data/analises/senado-7129.json",
@@ -5478,43 +5514,6 @@
      "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
      "https://legis.senado.leg.br/dadosabertos/processo/9044129",
      "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/8d6cea52-1751-4cd3-ae72-a019c63c197a"
-    ]
-   }
-  },
-  {
-   "votacao_id": "senado:7122",
-   "slug": "senado-7122",
-   "arquivo": "data/analises/senado-7122.json",
-   "titulo": "PEC do Fundo Constitucional do DF",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7122.html",
-   "contexto": {
-    "casa": "Senado Federal",
-    "data_sessao": "2026-12-02",
-    "materia": "PEC 1/2025",
-    "ementa_materia": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
-    "descricao_oficial_da_votacao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
-    "objeto_votado": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
-    "contexto_extra": "",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 63,
-     "nao": 0,
-     "abstencao": 0,
-     "obstrucao": 0,
-     "total": 63
-    },
-    "nao_votaram": {
-     "Ausência com justificativa oficial": 6,
-     "Presente, não registrou voto": 9,
-     "Não compareceu": 2,
-     "Presidiu (não vota)": 1
-    },
-    "orientacoes": [],
-    "contra_a_propria_bancada": [],
-    "emendas": [],
-    "fontes": [
-     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=594184",
-     "https://legis.senado.leg.br/dadosabertos/processo/8786193"
     ]
    }
   }
