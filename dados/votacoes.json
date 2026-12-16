@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:2572690-87",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T16:17:06"
+ },
+ {
+  "id": "camara:2572690-85",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T16:17:08"
+ },
+ {
+  "id": "camara:2665227-19",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 6275/2026",
+  "titulo": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T16:17:09"
+ },
+ {
+  "id": "camara:2665227-17",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 6275/2026",
+  "titulo": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T16:17:11"
+ },
+ {
   "id": "camara:2666639-19",
   "casa": "camara",
   "data_iso": "2026-12-16",
