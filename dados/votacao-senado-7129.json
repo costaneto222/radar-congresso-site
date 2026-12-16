@@ -12,8 +12,8 @@
   "obstrucao": 0,
   "presente_sem_voto": 0,
   "presidencia": 1,
-  "ausencia_justificada": 2,
-  "nao_compareceu": 6,
+  "ausencia_justificada": 3,
+  "nao_compareceu": 5,
   "outros": 9,
   "total": 72
  },
@@ -717,9 +717,9 @@
   {
    "votacao_id": "senado:7129",
    "parlamentar_id": "senado:6336",
-   "sigla": "NCom",
-   "classe": "nao_compareceu",
-   "descricao_oficial": "Não Compareceu",
+   "sigla": "AP",
+   "classe": "ausencia_justificada",
+   "descricao_oficial": "Atividade parlamentar",
    "partido": "PT",
    "uf": "CE",
    "nome": "Camilo Santana",
