@@ -1,5 +1,27 @@
 [
  {
+  "id": "camara:2572690-119",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 5229/2025",
+  "titulo": "Produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T18:32:05"
+ },
+ {
   "id": "camara:2572690-111",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -18346,6 +18368,28 @@
   },
   "nominal": false,
   "primeiro_visto_em": "2026-12-15T19:02:03"
+ },
+ {
+  "id": "senado:7130",
+  "casa": "senado",
+  "data_iso": "2026-12-15",
+  "materia": "PL 4675/2025",
+  "titulo": "Processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T19:06:12"
  },
  {
   "id": "senado:7129",
