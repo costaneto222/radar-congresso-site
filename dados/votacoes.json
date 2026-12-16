@@ -1,5 +1,71 @@
 [
  {
+  "id": "camara:2224115-98",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 5389/2019",
+  "titulo": "O âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T22:17:02"
+ },
+ {
+  "id": "camara:2224115-96",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 5389/2019",
+  "titulo": "O âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas",
+  "resultado": "",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T22:17:03"
+ },
+ {
+  "id": "camara:2224115-93",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 5389/2019",
+  "titulo": "O âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T22:17:05"
+ },
+ {
   "id": "camara:2626137-55",
   "casa": "camara",
   "data_iso": "2026-12-15",
