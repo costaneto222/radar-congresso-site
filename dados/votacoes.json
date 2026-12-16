@@ -1,5 +1,71 @@
 [
  {
+  "id": "camara:2661204-14",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 6569/2025",
+  "titulo": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T23:17:01"
+ },
+ {
+  "id": "camara:2360367-88",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 2374/2023",
+  "titulo": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T23:17:03"
+ },
+ {
+  "id": "camara:2360367-85",
+  "casa": "camara",
+  "data_iso": "2026-12-15",
+  "materia": "PL 2374/2023",
+  "titulo": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-15T23:17:04"
+ },
+ {
   "id": "camara:2647400-37",
   "casa": "camara",
   "data_iso": "2026-12-15",
