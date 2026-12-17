@@ -1,0 +1,26 @@
+{
+ "id": "camara:749470-465",
+ "casa": "camara",
+ "data_iso": "2026-12-16",
+ "materia": "PL 8085/2014",
+ "descricao": "Rejeitada a Emenda de Plenário n° 15.",
+ "resultado": "rejeitado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-465",
+ "analise": null
+}
