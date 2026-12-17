@@ -1,5 +1,115 @@
 [
  {
+  "id": "camara:749470-456",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 8085/2014",
+  "titulo": "Instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T23:47:06"
+ },
+ {
+  "id": "camara:2561480-45",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PRC 71/2025",
+  "titulo": "Cria a Bancada Cristã da Câmara dos Deputados",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T23:47:07"
+ },
+ {
+  "id": "camara:2561480-42",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PRC 71/2025",
+  "titulo": "Cria a Bancada Cristã da Câmara dos Deputados",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T23:47:09"
+ },
+ {
+  "id": "camara:2561480-40",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PRC 71/2025",
+  "titulo": "Cria a Bancada Cristã da Câmara dos Deputados",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T23:47:10"
+ },
+ {
+  "id": "camara:2561480-36",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PRC 71/2025",
+  "titulo": "Cria a Bancada Cristã da Câmara dos Deputados",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T23:47:12"
+ },
+ {
   "id": "camara:2561480-33",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -18443,18 +18553,18 @@
   "titulo": "Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dezembro de 2009; e 14.133, de…",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
+   "sim": 53,
    "nao": 0,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 1,
+   "nao_compareceu": 26,
+   "outros": 28,
+   "total": 53
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-16T23:34:41"
  },
  {
