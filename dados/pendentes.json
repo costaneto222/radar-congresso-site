@@ -3,6 +3,314 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2639692-58",
+   "slug": "camara-2639692-58",
+   "arquivo": "data/analises/camara-2639692-58.json",
+   "titulo": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2639692-58.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-16",
+    "materia": "PL 3716/2026",
+    "ementa_materia": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+    "descricao_oficial_da_votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+    "objeto_votado": "SBT 1/0: Revoga dispositivos das Leis nºs 9.074, de 7 de julho de 1995, 10.848, de 15 de março de 2004, e 11.488, de 15 de junho de 2007; altera e acrescenta dispositivos às 9.427, de 26 de dezembro de 1996; 10.848, de 15 de março de 2004; estabelece regra de transição para os leilões de reserva de capacidade na forma de sistemas de armazenamento de energia elétrica por baterias; e dá outras providências.",
+    "contexto_extra": "Votação do DTQ 3 (NOVO): Destaque de Preferência para o texto original do PL 3.716/2026 (161, IV).\nParecer às Emendas de Plenário proferido pelo Relator Dep. Danilo Forte (PP/CE) pela:\r\n• Comissão de Minas e Energia, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 245,
+     "nao": 206,
+     "abstencao": 2,
+     "obstrucao": 0,
+     "total": 453
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 63
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "André Fernandes",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Bia Kicis",
+      "partido": "PL",
+      "uf": "DF",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Capitão Alberto Neto",
+      "partido": "PL",
+      "uf": "AM",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Capitão Alden",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Carlos Jordy",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Caroline de Toni",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Cezinha de Madureira",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Chris Tonietto",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Coronel Fernanda",
+      "partido": "PL",
+      "uf": "MT",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Daniel Freitas",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Delegado Caveira",
+      "partido": "PL",
+      "uf": "PA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Delegado Paulo Bilynskyj",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Dr. Jaziel",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Filipe Barros",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Filipe Martins",
+      "partido": "PL",
+      "uf": "TO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "General Girão",
+      "partido": "PL",
+      "uf": "RN",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "General Pazuello",
+      "partido": "PL",
+      "uf": "RJ",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Giovani Cherini",
+      "partido": "PL",
+      "uf": "RS",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Gustavo Gayer",
+      "partido": "PL",
+      "uf": "GO",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "João Carlos Bacelar",
+      "partido": "PL",
+      "uf": "BA",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Junio Amaral",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marcio Alvino",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Marcos Pollon",
+      "partido": "PL",
+      "uf": "MS",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Mario Frias",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Mendonça Filho",
+      "partido": "PL",
+      "uf": "PE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Nikolas Ferreira",
+      "partido": "PL",
+      "uf": "MG",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Priscila Costa",
+      "partido": "PL",
+      "uf": "CE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Ricardo Guidi",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Rodolfo Nogueira",
+      "partido": "PL",
+      "uf": "MS",
+      "voto": "Sim",
+      "orientacao": "Não"
+     },
+     {
+      "nome": "Rodrigo Valadares",
+      "partido": "PL",
+      "uf": "SE",
+      "voto": "Sim",
+      "orientacao": "Não"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639692-58",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639692-58/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639692"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2364109-60",
    "slug": "camara-2364109-60",
    "arquivo": "data/analises/camara-2364109-60.json",
@@ -510,6 +818,42 @@
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2665839-7",
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2665839-7/votos",
      "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2487262"
+    ]
+   }
+  },
+  {
+   "votacao_id": "senado:7134",
+   "slug": "senado-7134",
+   "arquivo": "data/analises/senado-7134.json",
+   "titulo": "Tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/senado-7134.html",
+   "contexto": {
+    "casa": "Senado Federal",
+    "data_sessao": "2026-12-16",
+    "materia": "PLP 321/2026",
+    "ementa_materia": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.",
+    "descricao_oficial_da_votacao": "Votação nominal do Projeto de Lei Complementar nº 321, de 2026, nos termos do parecer.",
+    "objeto_votado": "Votação nominal do Projeto de Lei Complementar nº 321, de 2026, nos termos do parecer.",
+    "contexto_extra": "",
+    "resultado": "aprovado",
+    "placar": {
+     "sim": 61,
+     "nao": 8,
+     "abstencao": 0,
+     "obstrucao": 0,
+     "total": 69
+    },
+    "nao_votaram": {
+     "Não compareceu": 10,
+     "Ausência com justificativa oficial": 1,
+     "Presidiu (não vota)": 1
+    },
+    "orientacoes": [],
+    "contra_a_propria_bancada": [],
+    "emendas": [],
+    "fontes": [
+     "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=612032",
+     "https://legis.senado.leg.br/dadosabertos/processo/9162804"
     ]
    }
   },
@@ -4910,531 +5254,6 @@
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-75",
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-75/votos",
      "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2341099"
-    ]
-   }
-  },
-  {
-   "votacao_id": "camara:2661311-7",
-   "slug": "camara-2661311-7",
-   "arquivo": "data/analises/camara-2661311-7.json",
-   "titulo": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2661311-7.html",
-   "contexto": {
-    "casa": "Câmara dos Deputados",
-    "data_sessao": "2026-12-02",
-    "materia": "PL 4309/2021",
-    "ementa_materia": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
-    "descricao_oficial_da_votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426.",
-    "objeto_votado": "REQ 4599/2026: Requer regime de urgência para apreciação do Projeto de Lei nº 4.309/2021, que Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
-    "contexto_extra": "Apresentação do REQ n. 4599/2026 (Requerimento de Urgência (Art. 155 do RICD)), pela Deputado(a)a Tabata Amaral (PSB-SP), que: \"Requer regime de urgência para apreciação do Projeto de Lei nº 4.309/2021, que Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências\".",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 397,
-     "nao": 28,
-     "abstencao": 1,
-     "obstrucao": 0,
-     "total": 426
-    },
-    "nao_votaram": {
-     "Presidiu (não vota)": 1,
-     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 87
-    },
-    "orientacoes": [
-     {
-      "bancada": "Bl UniPpPsd...",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Fdr PSOL-REDE",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Fdr PT-PCdoB-PV",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Governo",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Maioria",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Minoria",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Oposição",
-      "orientacao": "Liberado"
-     },
-     {
-      "bancada": "AVANTE",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "MISSÃO",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "NOVO",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "PDT",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PL",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PRD",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PSB",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "SOLIDARIEDADE",
-      "orientacao": "sem orientação"
-     }
-    ],
-    "contra_a_propria_bancada": [
-     {
-      "nome": "Cabo Gilberto Silva",
-      "partido": "PL",
-      "uf": "PB",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Capitão Alden",
-      "partido": "PL",
-      "uf": "BA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Caroline de Toni",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Daniela Reinehr",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Gilvan da Federal",
-      "partido": "PL",
-      "uf": "ES",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Gustavo Gayer",
-      "partido": "PL",
-      "uf": "GO",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Junio Amaral",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Luiz Philippe de Orleans e Bragança",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Marcio Alvino",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Marcos Pollon",
-      "partido": "PL",
-      "uf": "MS",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Mario Frias",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Nicoletti",
-      "partido": "PL",
-      "uf": "RR",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Osmar Terra",
-      "partido": "PL",
-      "uf": "RS",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Rodolfo Nogueira",
-      "partido": "PL",
-      "uf": "MS",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Rosangela Moro",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Sargento Fahur",
-      "partido": "PL",
-      "uf": "PR",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Zé Trovão",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     }
-    ],
-    "emendas": [],
-    "fontes": [
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661311-7",
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661311-7/votos",
-     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2310535"
-    ]
-   }
-  },
-  {
-   "votacao_id": "camara:2659669-7",
-   "slug": "camara-2659669-7",
-   "arquivo": "data/analises/camara-2659669-7.json",
-   "titulo": "Criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª…",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2659669-7.html",
-   "contexto": {
-    "casa": "Câmara dos Deputados",
-    "data_sessao": "2026-12-02",
-    "materia": "PL 8132/2014",
-    "ementa_materia": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
-    "descricao_oficial_da_votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387.",
-    "objeto_votado": "REQ 4531/2026: Requer a urgência do Projeto de Lei nº 8132/2014",
-    "contexto_extra": "",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 268,
-     "nao": 119,
-     "abstencao": 0,
-     "obstrucao": 0,
-     "total": 387
-    },
-    "nao_votaram": {
-     "Presidiu (não vota)": 1,
-     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 126
-    },
-    "orientacoes": [
-     {
-      "bancada": "Bl UniPpPsd...",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Fdr PSOL-REDE",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "Fdr PT-PCdoB-PV",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Governo",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Maioria",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Minoria",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Oposição",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "AVANTE",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "MISSÃO",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "NOVO",
-      "orientacao": "Não"
-     },
-     {
-      "bancada": "PDT",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PL",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PRD",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PSB",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "SOLIDARIEDADE",
-      "orientacao": "sem orientação"
-     }
-    ],
-    "contra_a_propria_bancada": [
-     {
-      "nome": "Alfredo Gaspar",
-      "partido": "PL",
-      "uf": "AL",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "André Fernandes",
-      "partido": "PL",
-      "uf": "CE",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Bibo Nunes",
-      "partido": "PL",
-      "uf": "RS",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Cabo Gilberto Silva",
-      "partido": "PL",
-      "uf": "PB",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Capitão Alden",
-      "partido": "PL",
-      "uf": "BA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Carlos Jordy",
-      "partido": "PL",
-      "uf": "RJ",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Caroline de Toni",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Cezinha de Madureira",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Chris Tonietto",
-      "partido": "PL",
-      "uf": "RJ",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Coronel Chrisóstomo",
-      "partido": "PL",
-      "uf": "RO",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Daniel Freitas",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Daniela Reinehr",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Delegada Ione",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Delegado Caveira",
-      "partido": "PL",
-      "uf": "PA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Delegado Paulo Bilynskyj",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Delegado Éder Mauro",
-      "partido": "PL",
-      "uf": "PA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Dr. Frederico",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Dr. Jaziel",
-      "partido": "PL",
-      "uf": "CE",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Filipe Barros",
-      "partido": "PL",
-      "uf": "PR",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Filipe Martins",
-      "partido": "PL",
-      "uf": "TO",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Gilvan da Federal",
-      "partido": "PL",
-      "uf": "ES",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Giovani Cherini",
-      "partido": "PL",
-      "uf": "RS",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Greyce Elias",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Gustavo Gayer",
-      "partido": "PL",
-      "uf": "GO",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Ismael",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Itamar Paim",
-      "partido": "PL",
-      "uf": "PR",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Joaquim Passarinho",
-      "partido": "PL",
-      "uf": "PA",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "José Medeiros",
-      "partido": "PL",
-      "uf": "MT",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Julia Zanatta",
-      "partido": "PL",
-      "uf": "SC",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Junio Amaral",
-      "partido": "PL",
-      "uf": "MG",
-      "voto": "Não",
-      "orientacao": "Sim"
-     }
-    ],
-    "emendas": [],
-    "fontes": [
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659669-7",
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2659669-7/votos",
-     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/796251"
     ]
    }
   }

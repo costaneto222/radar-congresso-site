@@ -1,5 +1,71 @@
 [
  {
+  "id": "camara:2639692-63",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 3716/2026",
+  "titulo": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T22:17:07"
+ },
+ {
+  "id": "camara:2639692-60",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 3716/2026",
+  "titulo": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T22:17:08"
+ },
+ {
+  "id": "camara:2639692-58",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 3716/2026",
+  "titulo": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 245,
+   "nao": 206,
+   "abstencao": 2,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 453
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-16T22:17:10"
+ },
+ {
   "id": "camara:2611658-36",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -18135,18 +18201,18 @@
   "titulo": "Tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e…",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 61,
+   "nao": 8,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 1,
+   "nao_compareceu": 10,
+   "outros": 12,
+   "total": 69
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-16T22:04:42"
  },
  {
