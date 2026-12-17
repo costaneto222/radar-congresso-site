@@ -2009,17 +2009,6 @@
   },
   {
    "votacao_id": "camara:749470-479",
-   "parlamentar_id": "camara:220573",
-   "sigla": "Não",
-   "classe": "nao",
-   "descricao_oficial": "Não",
-   "partido": "PDT",
-   "uf": "AP",
-   "nome": "Dorinaldo Malafaia",
-   "registrado_em": "2026-12-17T00:03:22"
-  },
-  {
-   "votacao_id": "camara:749470-479",
    "parlamentar_id": "camara:220578",
    "sigla": "Não",
    "classe": "nao",
@@ -4162,6 +4151,17 @@
    "uf": "PA",
    "nome": "Dilvanda Faro",
    "registrado_em": "2026-12-17T00:01:08"
+  },
+  {
+   "votacao_id": "camara:749470-479",
+   "parlamentar_id": "camara:220573",
+   "sigla": "Não",
+   "classe": "nao",
+   "descricao_oficial": "Não",
+   "partido": "PT",
+   "uf": "AP",
+   "nome": "Dorinaldo Malafaia",
+   "registrado_em": "2026-12-17T00:03:22"
   },
   {
    "votacao_id": "camara:749470-479",
