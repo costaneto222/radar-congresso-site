@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:2611658-36",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1381/2026",
+  "titulo": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T21:32:06"
+ },
+ {
+  "id": "camara:2639692-46",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 3716/2026",
+  "titulo": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T21:32:07"
+ },
+ {
+  "id": "camara:2639692-44",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 3716/2026",
+  "titulo": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T21:32:09"
+ },
+ {
+  "id": "camara:2611658-34",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 1381/2026",
+  "titulo": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T21:32:10"
+ },
+ {
   "id": "camara:2443767-70",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -18040,11 +18128,11 @@
   "primeiro_visto_em": "2026-12-16T14:15:45"
  },
  {
-  "id": "senado:7133",
+  "id": "senado:7134",
   "casa": "senado",
   "data_iso": "2026-12-16",
-  "materia": "PLP 45/2026",
-  "titulo": "Resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as…",
+  "materia": "PLP 321/2026",
+  "titulo": "Tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e…",
   "resultado": "aprovado",
   "placar": {
    "sim": 0,
@@ -18059,6 +18147,28 @@
    "total": 0
   },
   "nominal": false,
+  "primeiro_visto_em": "2026-12-16T22:04:42"
+ },
+ {
+  "id": "senado:7133",
+  "casa": "senado",
+  "data_iso": "2026-12-16",
+  "materia": "PLP 45/2026",
+  "titulo": "Resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 54,
+   "nao": 12,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 1,
+   "nao_compareceu": 13,
+   "outros": 15,
+   "total": 66
+  },
+  "nominal": true,
   "primeiro_visto_em": "2026-12-16T21:19:29"
  },
  {
@@ -18069,18 +18179,18 @@
   "titulo": "Processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações…",
   "resultado": "aprovado",
   "placar": {
-   "sim": 0,
-   "nao": 0,
+   "sim": 39,
+   "nao": 34,
    "abstencao": 0,
    "obstrucao": 0,
    "presente_sem_voto": 0,
-   "presidencia": 0,
-   "ausencia_justificada": 0,
-   "nao_compareceu": 0,
-   "outros": 0,
-   "total": 0
+   "presidencia": 1,
+   "ausencia_justificada": 1,
+   "nao_compareceu": 6,
+   "outros": 8,
+   "total": 73
   },
-  "nominal": false,
+  "nominal": true,
   "primeiro_visto_em": "2026-12-16T21:19:29"
  },
  {
