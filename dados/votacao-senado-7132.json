@@ -1,0 +1,26 @@
+{
+ "id": "senado:7132",
+ "casa": "senado",
+ "data_iso": "2026-12-16",
+ "materia": "PL 4675/2025",
+ "descricao": "Votação nominal do Projeto de Lei nº 4.675, de 2025, nos termos do parecer, ressalvados os destaques.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoSessao=612032",
+ "analise": null
+}

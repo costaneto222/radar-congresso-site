@@ -1,5 +1,181 @@
 [
  {
+  "id": "camara:2443767-70",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2616/2024",
+  "titulo": "Perda dos dias remidos",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:10"
+ },
+ {
+  "id": "camara:2443767-67",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2616/2024",
+  "titulo": "Perda dos dias remidos",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:12"
+ },
+ {
+  "id": "camara:2443767-65",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2616/2024",
+  "titulo": "Perda dos dias remidos",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:13"
+ },
+ {
+  "id": "camara:2443767-61",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2616/2024",
+  "titulo": "Perda dos dias remidos",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:15"
+ },
+ {
+  "id": "camara:2443767-57",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2616/2024",
+  "titulo": "Perda dos dias remidos",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:16"
+ },
+ {
+  "id": "camara:2443767-54",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 2616/2024",
+  "titulo": "Perda dos dias remidos",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:18"
+ },
+ {
+  "id": "camara:2138680-100",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 7687/2017",
+  "titulo": "Estabelece sanções para a discriminação contra profissionais de limpeza pública",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:19"
+ },
+ {
+  "id": "camara:2138680-91",
+  "casa": "camara",
+  "data_iso": "2026-12-16",
+  "materia": "PL 7687/2017",
+  "titulo": "Estabelece sanções para a discriminação contra profissionais de limpeza pública",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T20:47:21"
+ },
+ {
   "id": "camara:2331573-119",
   "casa": "camara",
   "data_iso": "2026-12-16",
@@ -17862,6 +18038,50 @@
   },
   "nominal": false,
   "primeiro_visto_em": "2026-12-16T14:15:45"
+ },
+ {
+  "id": "senado:7133",
+  "casa": "senado",
+  "data_iso": "2026-12-16",
+  "materia": "PLP 45/2026",
+  "titulo": "Resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T21:19:29"
+ },
+ {
+  "id": "senado:7132",
+  "casa": "senado",
+  "data_iso": "2026-12-16",
+  "materia": "PL 4675/2025",
+  "titulo": "Processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-16T21:19:29"
  },
  {
   "id": "camara:2661204-14",
