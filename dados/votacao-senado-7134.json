@@ -12,8 +12,8 @@
   "obstrucao": 0,
   "presente_sem_voto": 0,
   "presidencia": 1,
-  "ausencia_justificada": 1,
-  "nao_compareceu": 10,
+  "ausencia_justificada": 2,
+  "nao_compareceu": 9,
   "outros": 12,
   "total": 69
  },
@@ -101,9 +101,9 @@
   {
    "votacao_id": "senado:7134",
    "parlamentar_id": "senado:70",
-   "sigla": "NCom",
-   "classe": "nao_compareceu",
-   "descricao_oficial": "Não Compareceu",
+   "sigla": "AP",
+   "classe": "ausencia_justificada",
+   "descricao_oficial": "Atividade parlamentar",
    "partido": "MDB",
    "uf": "AL",
    "nome": "Renan Calheiros",
