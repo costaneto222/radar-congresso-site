@@ -3,6 +3,146 @@
  "prompt": "prompts/analise_votacao.md",
  "pendentes": [
   {
+   "votacao_id": "camara:2579088-31",
+   "slug": "camara-2579088-31",
+   "arquivo": "data/analises/camara-2579088-31.json",
+   "titulo": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária…",
+   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2579088-31.html",
+   "contexto": {
+    "casa": "Câmara dos Deputados",
+    "data_sessao": "2026-12-21",
+    "materia": "PLP 226/2025",
+    "ementa_materia": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+    "descricao_oficial_da_votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+    "objeto_votado": "SBT 1/0: Parecer ao PLP 226/2025 que Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+    "contexto_extra": "Votação do DTQ 1 (NOVO): Destaque para Votação em Separado do inciso I do § 2º do art. 2º da Lei Complementar nº 210/2024, alterado pelo art. 2º do Substitutivo. (161, I).\nLeitura realizada em Plenário pela Dep. Laura Carneiro (PSD/RJ) do parecer do Relator pela:\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei Complementar nº 226, de 2025, na forma do Substitutivo adotado.\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei Complementar nº 226, de 2025, na forma do Substitutivo adotado pelo relator da Comissão de Saúde\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei Complementar nº 226, de 2025, na forma do Substitutivo adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei Complementar nº 226, de 2025, na forma do Substitutivo adotado pelo relator da Comissão de Saúde, com substitutivo.",
+    "resultado": "",
+    "placar": {
+     "sim": 400,
+     "nao": 13,
+     "abstencao": 1,
+     "obstrucao": 0,
+     "total": 414
+    },
+    "nao_votaram": {
+     "Presidiu (não vota)": 1,
+     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 102
+    },
+    "orientacoes": [
+     {
+      "bancada": "Bl UniPpPsd...",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PSOL-REDE",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Fdr PT-PCdoB-PV",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Governo",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "Maioria",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "Minoria",
+      "orientacao": "Liberado"
+     },
+     {
+      "bancada": "Oposição",
+      "orientacao": "Liberado"
+     },
+     {
+      "bancada": "AVANTE",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "MISSÃO",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "NOVO",
+      "orientacao": "Não"
+     },
+     {
+      "bancada": "PDT",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PL",
+      "orientacao": "Sim"
+     },
+     {
+      "bancada": "PRD",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "PSB",
+      "orientacao": "sem orientação"
+     },
+     {
+      "bancada": "SOLIDARIEDADE",
+      "orientacao": "sem orientação"
+     }
+    ],
+    "contra_a_propria_bancada": [
+     {
+      "nome": "Alfredo Gaspar",
+      "partido": "PL",
+      "uf": "AL",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Daniel Freitas",
+      "partido": "PL",
+      "uf": "SC",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Filipe Barros",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Marcio Alvino",
+      "partido": "PL",
+      "uf": "SP",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Marcos Pollon",
+      "partido": "PL",
+      "uf": "MS",
+      "voto": "Não",
+      "orientacao": "Sim"
+     },
+     {
+      "nome": "Sargento Fahur",
+      "partido": "PL",
+      "uf": "PR",
+      "voto": "Não",
+      "orientacao": "Sim"
+     }
+    ],
+    "emendas": [],
+    "fontes": [
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579088-31",
+     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579088-31/votos",
+     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088"
+    ]
+   }
+  },
+  {
    "votacao_id": "camara:2579088-28",
    "slug": "camara-2579088-28",
    "arquivo": "data/analises/camara-2579088-28.json",
@@ -5006,117 +5146,6 @@
     "fontes": [
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137",
      "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137/votos",
-     "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
-    ]
-   }
-  },
-  {
-   "votacao_id": "camara:2458742-130",
-   "slug": "camara-2458742-130",
-   "arquivo": "data/analises/camara-2458742-130.json",
-   "titulo": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
-   "pagina": "https://costaneto222.github.io/radar-congresso-site/votacao/camara-2458742-130.html",
-   "contexto": {
-    "casa": "Câmara dos Deputados",
-    "data_sessao": "2026-12-04",
-    "materia": "PEC 34/2024",
-    "ementa_materia": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
-    "descricao_oficial_da_votacao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
-    "objeto_votado": "RPD 14/0: Requerimento de Adiamento da Discussão - PEC 34/2024 Turno 2",
-    "contexto_extra": "Votação em primeiro turno.",
-    "resultado": "aprovado",
-    "placar": {
-     "sim": 448,
-     "nao": 3,
-     "abstencao": 0,
-     "obstrucao": 0,
-     "total": 451
-    },
-    "nao_votaram": {
-     "Não registrou voto (inferido: não consta na lista oficial de votos desta votação)": 64
-    },
-    "orientacoes": [
-     {
-      "bancada": "Bl UniPpPsd...",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Fdr PSOL-REDE",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "Fdr PT-PCdoB-PV",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Governo",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Maioria",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Minoria",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "Oposição",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "AVANTE",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "MISSÃO",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "NOVO",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PDT",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PL",
-      "orientacao": "Sim"
-     },
-     {
-      "bancada": "PRD",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "PSB",
-      "orientacao": "sem orientação"
-     },
-     {
-      "bancada": "SOLIDARIEDADE",
-      "orientacao": "sem orientação"
-     }
-    ],
-    "contra_a_propria_bancada": [
-     {
-      "nome": "Delegado Paulo Bilynskyj",
-      "partido": "PL",
-      "uf": "SP",
-      "voto": "Não",
-      "orientacao": "Sim"
-     },
-     {
-      "nome": "Rodrigo Valadares",
-      "partido": "PL",
-      "uf": "SE",
-      "voto": "Não",
-      "orientacao": "Sim"
-     }
-    ],
-    "emendas": [],
-    "fontes": [
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130",
-     "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130/votos",
      "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742"
     ]
    }

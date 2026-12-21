@@ -1,0 +1,26 @@
+{
+ "id": "camara:796251-124",
+ "casa": "camara",
+ "data_iso": "2026-12-21",
+ "materia": "PL 8132/2014",
+ "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.132, de 2014, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+ "resultado": "aprovado",
+ "placar": {
+  "sim": 0,
+  "nao": 0,
+  "abstencao": 0,
+  "obstrucao": 0,
+  "presente_sem_voto": 0,
+  "presidencia": 0,
+  "ausencia_justificada": 0,
+  "nao_compareceu": 0,
+  "outros": 0,
+  "total": 0
+ },
+ "orientacoes": [],
+ "rebeldes": [],
+ "nao_registrados": [],
+ "votos": [],
+ "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/796251-124",
+ "analise": null
+}

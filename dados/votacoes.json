@@ -1,5 +1,137 @@
 [
  {
+  "id": "camara:2661182-21",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 6059/2026",
+  "titulo": "Medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:47:01"
+ },
+ {
+  "id": "camara:2661182-18",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 6059/2026",
+  "titulo": "Medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:47:03"
+ },
+ {
+  "id": "camara:796251-129",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 8132/2014",
+  "titulo": "Criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:47:04"
+ },
+ {
+  "id": "camara:796251-124",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 8132/2014",
+  "titulo": "Criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:47:06"
+ },
+ {
+  "id": "camara:2579088-33",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PLP 226/2025",
+  "titulo": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:47:07"
+ },
+ {
+  "id": "camara:2579088-31",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PLP 226/2025",
+  "titulo": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária…",
+  "resultado": "",
+  "placar": {
+   "sim": 400,
+   "nao": 13,
+   "abstencao": 1,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 1,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 1,
+   "total": 414
+  },
+  "nominal": true,
+  "primeiro_visto_em": "2026-12-21T14:47:09"
+ },
+ {
   "id": "camara:2579088-28",
   "casa": "camara",
   "data_iso": "2026-12-21",
