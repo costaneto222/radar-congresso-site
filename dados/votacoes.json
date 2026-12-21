@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:2655687-35",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 805/2024",
+  "titulo": "Coibir a obsolescência programada e regular o direito ao reparo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T15:17:01"
+ },
+ {
+  "id": "camara:2655687-32",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 805/2024",
+  "titulo": "Coibir a obsolescência programada e regular o direito ao reparo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T15:17:03"
+ },
+ {
+  "id": "camara:2655687-30",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 805/2024",
+  "titulo": "Coibir a obsolescência programada e regular o direito ao reparo",
+  "resultado": "rejeitado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T15:17:04"
+ },
+ {
+  "id": "camara:2655687-28",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 805/2024",
+  "titulo": "Coibir a obsolescência programada e regular o direito ao reparo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T15:17:06"
+ },
+ {
   "id": "camara:2643842-36",
   "casa": "camara",
   "data_iso": "2026-12-21",
