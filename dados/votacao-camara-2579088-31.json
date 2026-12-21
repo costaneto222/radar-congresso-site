@@ -1569,17 +1569,6 @@
   },
   {
    "votacao_id": "camara:2579088-31",
-   "parlamentar_id": "camara:220604",
-   "sigla": "Sim",
-   "classe": "sim",
-   "descricao_oficial": "Sim",
-   "partido": "PDT",
-   "uf": "RJ",
-   "nome": "Marcos Tavares",
-   "registrado_em": "2026-12-21T13:57:14"
-  },
-  {
-   "votacao_id": "camara:2579088-31",
    "parlamentar_id": "camara:74158",
    "sigla": "Sim",
    "classe": "sim",
@@ -2655,6 +2644,17 @@
    "uf": "SP",
    "nome": "Marangoni",
    "registrado_em": "2026-12-21T14:02:18"
+  },
+  {
+   "votacao_id": "camara:2579088-31",
+   "parlamentar_id": "camara:220604",
+   "sigla": "Sim",
+   "classe": "sim",
+   "descricao_oficial": "Sim",
+   "partido": "PODE",
+   "uf": "RJ",
+   "nome": "Marcos Tavares",
+   "registrado_em": "2026-12-21T13:57:14"
   },
   {
    "votacao_id": "camara:2579088-31",

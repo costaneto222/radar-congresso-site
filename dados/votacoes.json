@@ -1,5 +1,49 @@
 [
  {
+  "id": "camara:2643842-36",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 5086/2026",
+  "titulo": "Regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T15:02:01"
+ },
+ {
+  "id": "camara:2643842-33",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 5086/2026",
+  "titulo": "Regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua…",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T15:02:03"
+ },
+ {
   "id": "camara:2661182-21",
   "casa": "camara",
   "data_iso": "2026-12-21",
