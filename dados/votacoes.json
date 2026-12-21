@@ -1,5 +1,93 @@
 [
  {
+  "id": "camara:2667396-16",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PRC 63/2026",
+  "titulo": "Procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:17:01"
+ },
+ {
+  "id": "camara:2667396-14",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PRC 63/2026",
+  "titulo": "Procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:17:03"
+ },
+ {
+  "id": "camara:2667398-7",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PRC 63/2026",
+  "titulo": "Procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:17:04"
+ },
+ {
+  "id": "camara:2667255-7",
+  "casa": "camara",
+  "data_iso": "2026-12-21",
+  "materia": "PL 805/2024",
+  "titulo": "Coibir a obsolescência programada e regular o direito ao reparo",
+  "resultado": "aprovado",
+  "placar": {
+   "sim": 0,
+   "nao": 0,
+   "abstencao": 0,
+   "obstrucao": 0,
+   "presente_sem_voto": 0,
+   "presidencia": 0,
+   "ausencia_justificada": 0,
+   "nao_compareceu": 0,
+   "outros": 0,
+   "total": 0
+  },
+  "nominal": false,
+  "primeiro_visto_em": "2026-12-21T14:17:06"
+ },
+ {
   "id": "camara:2631311-58",
   "casa": "camara",
   "data_iso": "2026-12-16",
