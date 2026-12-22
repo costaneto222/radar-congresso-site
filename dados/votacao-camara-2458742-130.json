@@ -180,6 +180,14 @@
   },
   {
    "votacao_id": "camara:2458742-130",
+   "parlamentar_id": "camara:220604",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Marcos Tavares",
+   "partido": "PDT",
+   "uf": "RJ"
+  },
+  {
+   "votacao_id": "camara:2458742-130",
    "parlamentar_id": "camara:221328",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Adilson Barroso",
@@ -305,14 +313,6 @@
    "nome": "Gilson Daniel",
    "partido": "PODE",
    "uf": "ES"
-  },
-  {
-   "votacao_id": "camara:2458742-130",
-   "parlamentar_id": "camara:220604",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Marcos Tavares",
-   "partido": "PODE",
-   "uf": "RJ"
   },
   {
    "votacao_id": "camara:2458742-130",
