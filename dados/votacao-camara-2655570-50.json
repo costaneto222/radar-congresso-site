@@ -210,14 +210,6 @@
   },
   {
    "votacao_id": "camara:2655570-50",
-   "parlamentar_id": "camara:220604",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Marcos Tavares",
-   "partido": "PDT",
-   "uf": "RJ"
-  },
-  {
-   "votacao_id": "camara:2655570-50",
    "parlamentar_id": "camara:74158",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Mário Heringer",
@@ -303,6 +295,14 @@
    "nome": "Dra. Alessandra Haber",
    "partido": "PODE",
    "uf": "PA"
+  },
+  {
+   "votacao_id": "camara:2655570-50",
+   "parlamentar_id": "camara:220604",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Marcos Tavares",
+   "partido": "PODE",
+   "uf": "RJ"
   },
   {
    "votacao_id": "camara:2655570-50",
