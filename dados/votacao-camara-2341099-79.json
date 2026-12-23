@@ -244,6 +244,14 @@
   },
   {
    "votacao_id": "camara:2341099-79",
+   "parlamentar_id": "camara:220604",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Marcos Tavares",
+   "partido": "PDT",
+   "uf": "RJ"
+  },
+  {
+   "votacao_id": "camara:2341099-79",
    "parlamentar_id": "camara:178937",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Altineu Côrtes",
@@ -385,14 +393,6 @@
    "nome": "Duda Ramos",
    "partido": "PODE",
    "uf": "RR"
-  },
-  {
-   "votacao_id": "camara:2341099-79",
-   "parlamentar_id": "camara:220604",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Marcos Tavares",
-   "partido": "PODE",
-   "uf": "RJ"
   },
   {
    "votacao_id": "camara:2341099-79",
