@@ -311,6 +311,22 @@
   },
   {
    "votacao_id": "camara:2394518-60",
+   "parlamentar_id": "camara:220573",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Dorinaldo Malafaia",
+   "partido": "PDT",
+   "uf": "AP"
+  },
+  {
+   "votacao_id": "camara:2394518-60",
+   "parlamentar_id": "camara:220604",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Marcos Tavares",
+   "partido": "PDT",
+   "uf": "RJ"
+  },
+  {
+   "votacao_id": "camara:2394518-60",
    "parlamentar_id": "camara:74158",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Mário Heringer",
@@ -476,14 +492,6 @@
    "nome": "Marangoni",
    "partido": "PODE",
    "uf": "SP"
-  },
-  {
-   "votacao_id": "camara:2394518-60",
-   "parlamentar_id": "camara:220604",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Marcos Tavares",
-   "partido": "PODE",
-   "uf": "RJ"
   },
   {
    "votacao_id": "camara:2394518-60",
@@ -668,14 +676,6 @@
    "nome": "Dilvanda Faro",
    "partido": "PT",
    "uf": "PA"
-  },
-  {
-   "votacao_id": "camara:2394518-60",
-   "parlamentar_id": "camara:220573",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Dorinaldo Malafaia",
-   "partido": "PT",
-   "uf": "AP"
   },
   {
    "votacao_id": "camara:2394518-60",
