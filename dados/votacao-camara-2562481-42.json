@@ -156,14 +156,6 @@
   },
   {
    "votacao_id": "camara:2562481-42",
-   "parlamentar_id": "camara:220604",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Marcos Tavares",
-   "partido": "PDT",
-   "uf": "RJ"
-  },
-  {
-   "votacao_id": "camara:2562481-42",
    "parlamentar_id": "camara:204388",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Bibo Nunes",
@@ -257,6 +249,14 @@
    "nome": "Marangoni",
    "partido": "PODE",
    "uf": "SP"
+  },
+  {
+   "votacao_id": "camara:2562481-42",
+   "parlamentar_id": "camara:220604",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Marcos Tavares",
+   "partido": "PODE",
+   "uf": "RJ"
   },
   {
    "votacao_id": "camara:2562481-42",

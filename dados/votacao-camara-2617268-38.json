@@ -113,14 +113,6 @@
  "nao_registrados": [
   {
    "votacao_id": "camara:2617268-38",
-   "parlamentar_id": "camara:220703",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Neto Carletto",
-   "partido": "AVANTE",
-   "uf": "BA"
-  },
-  {
-   "votacao_id": "camara:2617268-38",
    "parlamentar_id": "camara:178972",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Alex Manente",
@@ -478,6 +470,14 @@
    "nome": "Nely Aquino",
    "partido": "PODE",
    "uf": "MG"
+  },
+  {
+   "votacao_id": "camara:2617268-38",
+   "parlamentar_id": "camara:220703",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Neto Carletto",
+   "partido": "PODE",
+   "uf": "BA"
   },
   {
    "votacao_id": "camara:2617268-38",
