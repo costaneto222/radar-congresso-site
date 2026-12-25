@@ -157,6 +157,14 @@
   },
   {
    "votacao_id": "camara:2234260-206",
+   "parlamentar_id": "camara:220703",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Neto Carletto",
+   "partido": "AVANTE",
+   "uf": "BA"
+  },
+  {
+   "votacao_id": "camara:2234260-206",
    "parlamentar_id": "camara:141391",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Arnaldo Jardim",
@@ -322,6 +330,14 @@
    "nome": "Afonso Motta",
    "partido": "PDT",
    "uf": "RS"
+  },
+  {
+   "votacao_id": "camara:2234260-206",
+   "parlamentar_id": "camara:220604",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Marcos Tavares",
+   "partido": "PDT",
+   "uf": "RJ"
   },
   {
    "votacao_id": "camara:2234260-206",
@@ -797,27 +813,11 @@
   },
   {
    "votacao_id": "camara:2234260-206",
-   "parlamentar_id": "camara:220604",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Marcos Tavares",
-   "partido": "PODE",
-   "uf": "RJ"
-  },
-  {
-   "votacao_id": "camara:2234260-206",
    "parlamentar_id": "camara:204566",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Marreca Filho",
    "partido": "PODE",
    "uf": "MA"
-  },
-  {
-   "votacao_id": "camara:2234260-206",
-   "parlamentar_id": "camara:220703",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Neto Carletto",
-   "partido": "PODE",
-   "uf": "BA"
   },
   {
    "votacao_id": "camara:2234260-206",
