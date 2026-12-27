@@ -200,14 +200,6 @@
   },
   {
    "votacao_id": "camara:2662802-8",
-   "parlamentar_id": "camara:220573",
-   "motivo": "nao_consta_na_lista_de_votos",
-   "nome": "Dorinaldo Malafaia",
-   "partido": "PDT",
-   "uf": "AP"
-  },
-  {
-   "votacao_id": "camara:2662802-8",
    "parlamentar_id": "camara:204374",
    "motivo": "nao_consta_na_lista_de_votos",
    "nome": "Bia Kicis",
@@ -381,6 +373,14 @@
    "nome": "Delegada Adriana Accorsi",
    "partido": "PT",
    "uf": "GO"
+  },
+  {
+   "votacao_id": "camara:2662802-8",
+   "parlamentar_id": "camara:220573",
+   "motivo": "nao_consta_na_lista_de_votos",
+   "nome": "Dorinaldo Malafaia",
+   "partido": "PT",
+   "uf": "AP"
   },
   {
    "votacao_id": "camara:2662802-8",
